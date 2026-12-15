@@ -1,0 +1,13 @@
+**2026-27 Delinquents Bowl Pool**
+
+| *Last updated:  2026-12-15 13:00:14*
+| *16 entries*
+| *Pot:  $160 (16 entries × $10) · Bowls 25% · CFP 25% · Combined 50%*
+
+.. csv-table::
+   :header: "Prize", "Counts", "Games scored", "Leader"
+   :class: rankings
+
+   "`Bowls <bowls/index.html>`__", "Non-playoff bowls, sure things, bowl bonus questions", "0 of 36", ""
+   "`CFP <cfp/index.html>`__", "Playoff games, CFP bonus questions", "0 of 11", ""
+   "`Combined <combined/index.html>`__", "Everything", "0 of 47", ""

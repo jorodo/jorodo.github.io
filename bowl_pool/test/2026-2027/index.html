@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
 <head>
 <meta charset="utf-8" />
-<meta name="generator" content="Docutils 0.23.1: https://docutils.sourceforge.io/" />
+<meta name="generator" content="Docutils 0.21.2: https://docutils.sourceforge.io/" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>index.txt</title>
 <style type="text/css">
@@ -10,7 +10,7 @@
 /* Minimal style sheet for the HTML output of Docutils.                    */
 /*                                                                         */
 /* :Author: Günter Milde, based on html4css1.css by David Goodger          */
-/* :Id: $Id: minimal.css 10018 2025-03-06 16:19:15Z milde $                                                               */
+/* :Id: $Id: minimal.css 9545 2024-02-17 10:37:56Z milde $                                                               */
 /* :Copyright: © 2015, 2021 Günter Milde.                                  */
 /* :License: Released under the terms of the `2-Clause BSD license`_,      */
 /*    in short:                                                            */
@@ -78,9 +78,10 @@ span.problematic {
 /* Lists */
 
 /* compact and simple lists: no margin between items */
-.simple  li, .simple  ul, .simple  ol, .simple  > li p,
-.compact li, .compact ul, .compact ol, .compact > li p,
-dl.simple  > dd, dl.compact > dd, dl.docinfo > dd {
+.simple  li, .simple  ul, .simple  ol,
+.compact li, .compact ul, .compact ol,
+.simple  > li p, dl.simple  > dd,
+.compact > li p, dl.compact > dd {
   margin-top: 0;
   margin-bottom: 0;
 }
@@ -149,7 +150,7 @@ dl.option-list > dd > *:first-child
 /* Bibliographic Fields (docinfo) */
 dl.docinfo pre.address {
   font: inherit;
-  margin: 0;
+  margin: 0.5em 0;
 }
 dl.docinfo > dd.authors > p { margin: 0; }
 
@@ -243,11 +244,10 @@ table.align-left, table.align-center, table.align-right {
 div.line-block { display: block; }
 div.line-block div.line-block, pre { margin-left: 2em; }
 
-/* Code line numbers: don't copy with drag-and-drop */
+/* Code line numbers: dropped when copying text from the page */
 pre.code .ln { display: none; }
 pre.code code:before {
-  content: attr(data-lineno);
-  font-size: small;
+  content: attr(data-lineno); /* …, none) fallback not supported by any browser */
   color: gray;
 }
 
@@ -299,12 +299,7 @@ img, svg, header, footer, main, aside, nav, section, figure, video, details {
 }
 svg { width: auto; height: auto; }  /* enable scaling of SVG images */
 /* inline images */
-
-p img, p svg, p video,
-h1 img, h2 img, h3 img, h4 img, h5 img, h6 img,
-h1 svg, h2 svg, h3 svg, h4 svg, h5 svg, h6 svg {
-  display: inline;
-}
+p img, p svg, p video { display: inline; }
 
 </style>
 <style type="text/css">
@@ -313,7 +308,7 @@ h1 svg, h2 svg, h3 svg, h4 svg, h5 svg, h6 svg {
 /* Rules for easy reading and pre-defined style variants.                  */
 /*                                                                         */
 /* :Author: Günter Milde, based on html4css1.css by David Goodger          */
-/* :Id: $Id: plain.css 10079 2025-04-10 12:01:48Z milde $                                                               */
+/* :Id: $Id: plain.css 9615 2024-04-06 13:28:15Z milde $                                                               */
 /* :Copyright: © 2015 Günter Milde.                                        */
 /* :License: Released under the terms of the `2-Clause BSD license`_,      */
 /*    in short:                                                            */
@@ -468,7 +463,8 @@ pre.math, pre.code {
 
 /* Block Quotes and Topics */
 bockquote { margin: 1em 2em; }
-blockquote p.attribution {
+blockquote p.attribution,
+.topic p.attribution {
   text-align: right;
   margin-left: 20%;
 }
@@ -691,399 +687,18 @@ table.wide thead th:nth-child(2) { z-index: 3; background: #f0f2f5; }
 
 <p><strong>2026-27 Bowl Pool</strong></p>
 <div class="line-block">
-<div class="line"><em>Picks due:  Tuesday, Dec 15, 12:00 pm ET</em></div>
-<div class="line"><em>47 games; the standings appear here once picks are in.</em></div>
+<div class="line"><em>Last updated:  2026-12-15 13:00:14</em></div>
 </div>
-<table class="wide">
-<thead>
-<tr><th class="head"><p>#</p></th>
-<th class="head"><p>Game</p></th>
-<th class="head"><p>Kickoff (ET)</p></th>
-<th class="head"><p>Favorite</p></th>
-<th class="head"><p>Spread</p></th>
-<th class="head"><p>Underdog</p></th>
-<th class="head"><p>Pts</p></th>
-</tr>
-</thead>
-<tbody>
-<tr><td><p>1</p></td>
-<td><p>IS4S Salute to Veterans Bowl</p></td>
-<td><p>2026-12-15 17:30</p></td>
-<td><p>Tulsa</p></td>
-<td><p>7</p></td>
-<td><p>Kennesaw State</p></td>
-<td><p>1</p></td>
-</tr>
-<tr><td><p>2</p></td>
-<td><p>Frisco Football Classic</p></td>
-<td><p>2026-12-15 21:00</p></td>
-<td><p>North Texas</p></td>
-<td><p>11.5</p></td>
-<td><p>Buffalo</p></td>
-<td><p>1</p></td>
-</tr>
-<tr><td><p>3</p></td>
-<td><p>TransPerfect San Juan Bowl</p></td>
-<td><p>2026-12-16 19:30</p></td>
-<td><p>Fresno State</p></td>
-<td><p>5.5</p></td>
-<td><p>South Alabama</p></td>
-<td><p>1</p></td>
-</tr>
-<tr><td><p>4</p></td>
-<td><p>CURE Auto Insurance Boca Raton Bowl</p></td>
-<td><p>2026-12-18 11:00</p></td>
-<td><p>UConn</p></td>
-<td><p>3</p></td>
-<td><p>Florida Atlantic</p></td>
-<td><p>1</p></td>
-</tr>
-<tr><td><p>5</p></td>
-<td><p>Union Home Mortgage Gasparilla Bowl</p></td>
-<td><p>2026-12-18 14:30</p></td>
-<td><p>Alabama</p></td>
-<td><p>13.5</p></td>
-<td><p>Cincinnati</p></td>
-<td><p>1</p></td>
-</tr>
-<tr><td><p>6</p></td>
-<td><p>CFP First Round (at BYU)</p></td>
-<td><p>2026-12-18 20:00</p></td>
-<td><p>BYU</p></td>
-<td><p>1.5</p></td>
-<td><p>Indiana</p></td>
-<td><p>2</p></td>
-</tr>
-<tr><td><p>7</p></td>
-<td><p>CFP First Round (at Tennessee)</p></td>
-<td><p>2026-12-19 12:00</p></td>
-<td><p>Tennessee</p></td>
-<td><p>4</p></td>
-<td><p>Iowa</p></td>
-<td><p>2</p></td>
-</tr>
-<tr><td><p>8</p></td>
-<td><p>CFP First Round (at Texas)</p></td>
-<td><p>2026-12-19 15:30</p></td>
-<td><p>Texas</p></td>
-<td><p>20.5</p></td>
-<td><p>Boise State</p></td>
-<td><p>2</p></td>
-</tr>
-<tr><td><p>9</p></td>
-<td><p>CFP First Round (at Miami)</p></td>
-<td><p>2026-12-19 19:30</p></td>
-<td><p>Miami</p></td>
-<td><p>7</p></td>
-<td><p>Texas Tech</p></td>
-<td><p>2</p></td>
-</tr>
-<tr><td><p>10</p></td>
-<td><p>Myrtle Beach Bowl</p></td>
-<td><p>2026-12-21 11:00</p></td>
-<td><p>App State</p></td>
-<td><p>3</p></td>
-<td><p>Middle Tennessee</p></td>
-<td><p>1</p></td>
-</tr>
-<tr><td><p>11</p></td>
-<td><p>Famous Idaho Potato Bowl</p></td>
-<td><p>2026-12-21 14:30</p></td>
-<td><p>Texas State</p></td>
-<td><p>12.5</p></td>
-<td><p>Western Michigan</p></td>
-<td><p>1</p></td>
-</tr>
-<tr><td><p>12</p></td>
-<td><p>Sanders Grossman Law Puerto Rico Bowl</p></td>
-<td><p>2026-12-22 13:30</p></td>
-<td><p>Delaware</p></td>
-<td><p>3</p></td>
-<td><p>Miami (OH)</p></td>
-<td><p>1</p></td>
-</tr>
-<tr><td><p>13</p></td>
-<td><p>StaffDNA Cure Bowl</p></td>
-<td><p>2026-12-22 17:00</p></td>
-<td><p>Georgia Southern</p></td>
-<td><p>7.5</p></td>
-<td><p>Toledo</p></td>
-<td><p>1</p></td>
-</tr>
-<tr><td><p>14</p></td>
-<td><p>Radiance Technologies Independence Bowl</p></td>
-<td><p>2026-12-22 20:30</p></td>
-<td><p>Washington</p></td>
-<td><p>5.5</p></td>
-<td><p>Arizona State</p></td>
-<td><p>1</p></td>
-</tr>
-<tr><td><p>15</p></td>
-<td><p>AWM New Orleans Bowl</p></td>
-<td><p>2026-12-23 14:00</p></td>
-<td><p>Louisiana</p></td>
-<td><p>2.5</p></td>
-<td><p>Jacksonville State</p></td>
-<td><p>1</p></td>
-</tr>
-<tr><td><p>16</p></td>
-<td><p>Lockheed Martin Armed Forces Bowl</p></td>
-<td><p>2026-12-23 17:30</p></td>
-<td><p>Air Force</p></td>
-<td><p>7.5</p></td>
-<td><p>UTSA</p></td>
-<td><p>1</p></td>
-</tr>
-<tr><td><p>17</p></td>
-<td><p>San Diego County Credit Union Poinsettia Bowl</p></td>
-<td><p>2026-12-23 19:30</p></td>
-<td><p>Oregon State</p></td>
-<td><p>2.5</p></td>
-<td><p>Stanford</p></td>
-<td><p>1</p></td>
-</tr>
-<tr><td><p>18</p></td>
-<td><p>Frisco Bowl</p></td>
-<td><p>2026-12-23 21:00</p></td>
-<td><p>Liberty</p></td>
-<td><p>3</p></td>
-<td><p>New Mexico</p></td>
-<td><p>1</p></td>
-</tr>
-<tr><td><p>19</p></td>
-<td><p>Isleta New Mexico Bowl</p></td>
-<td><p>2026-12-24 14:30</p></td>
-<td><p>Wyoming</p></td>
-<td><p>2.5</p></td>
-<td><p>Tulane</p></td>
-<td><p>1</p></td>
-</tr>
-<tr><td><p>20</p></td>
-<td><p>Sheraton Hawaiʻi Bowl</p></td>
-<td><p>2026-12-24 19:00</p></td>
-<td><p>UNLV</p></td>
-<td><p>1.5</p></td>
-<td><p>San Diego State</p></td>
-<td><p>1</p></td>
-</tr>
-<tr><td><p>21</p></td>
-<td><p>Bad Boy Mowers Pinstripe Bowl</p></td>
-<td><p>2026-12-26 12:00</p></td>
-<td><p>Northwestern</p></td>
-<td><p>1.5</p></td>
-<td><p>Virginia</p></td>
-<td><p>1</p></td>
-</tr>
-<tr><td><p>22</p></td>
-<td><p>Wasabi Fenway Bowl</p></td>
-<td><p>2026-12-26 14:00</p></td>
-<td><p>James Madison</p></td>
-<td><p>3</p></td>
-<td><p>Pittsburgh</p></td>
-<td><p>1</p></td>
-</tr>
-<tr><td><p>23</p></td>
-<td><p>Duke's Mayo Bowl</p></td>
-<td><p>2026-12-26 15:30</p></td>
-<td><p>North Carolina</p></td>
-<td><p>6</p></td>
-<td><p>Illinois</p></td>
-<td><p>1</p></td>
-</tr>
-<tr><td><p>24</p></td>
-<td><p>68 Ventures Bowl</p></td>
-<td><p>2026-12-26 17:30</p></td>
-<td><p>Marshall</p></td>
-<td><p>2.5</p></td>
-<td><p>Central Michigan</p></td>
-<td><p>1</p></td>
-</tr>
-<tr><td><p>25</p></td>
-<td><p>Cactus Bowl</p></td>
-<td><p>2026-12-26 19:30</p></td>
-<td><p>UCF</p></td>
-<td><p>3.5</p></td>
-<td><p>Minnesota</p></td>
-<td><p>1</p></td>
-</tr>
-<tr><td><p>26</p></td>
-<td><p>Freedom Mortgage Military Bowl</p></td>
-<td><p>2026-12-28 14:00</p></td>
-<td><p>Virginia Tech</p></td>
-<td><p>3.5</p></td>
-<td><p>Army</p></td>
-<td><p>1</p></td>
-</tr>
-<tr><td><p>27</p></td>
-<td><p>The Onion Holiday Bowl</p></td>
-<td><p>2026-12-28 17:00</p></td>
-<td><p>Arizona</p></td>
-<td><p>4.5</p></td>
-<td><p>Duke</p></td>
-<td><p>1</p></td>
-</tr>
-<tr><td><p>28</p></td>
-<td><p>JLab Birmingham Bowl</p></td>
-<td><p>2026-12-29 14:00</p></td>
-<td><p>South Carolina</p></td>
-<td><p>11.5</p></td>
-<td><p>East Carolina</p></td>
-<td><p>1</p></td>
-</tr>
-<tr><td><p>29</p></td>
-<td><p>Pop-Tarts Bowl</p></td>
-<td><p>2026-12-29 17:30</p></td>
-<td><p>Clemson</p></td>
-<td><p>1.5</p></td>
-<td><p>Oklahoma State</p></td>
-<td><p>1</p></td>
-</tr>
-<tr><td><p>30</p></td>
-<td><p>Valero Alamo Bowl</p></td>
-<td><p>2026-12-29 21:00</p></td>
-<td><p>Oregon</p></td>
-<td><p>4</p></td>
-<td><p>Houston</p></td>
-<td><p>1</p></td>
-</tr>
-<tr><td><p>31</p></td>
-<td><p>TaxSlayer Gator Bowl</p></td>
-<td><p>2026-12-30 11:30</p></td>
-<td><p>Auburn</p></td>
-<td><p>7.5</p></td>
-<td><p>Louisville</p></td>
-<td><p>1</p></td>
-</tr>
-<tr><td><p>32</p></td>
-<td><p>Liberty Mutual Music City Bowl</p></td>
-<td><p>2026-12-30 15:00</p></td>
-<td><p>Kentucky</p></td>
-<td><p>3</p></td>
-<td><p>Penn State</p></td>
-<td><p>1</p></td>
-</tr>
-<tr><td><p>33</p></td>
-<td><p>CFP Quarterfinal (Fiesta)</p></td>
-<td><p>2026-12-30 19:30</p></td>
-<td><p>Utah</p></td>
-<td><p>0</p></td>
-<td><p>Miami/Texas Tech</p></td>
-<td><p>3</p></td>
-</tr>
-<tr><td><p>34</p></td>
-<td><p>ReliaQuest Bowl</p></td>
-<td><p>2026-12-31 12:00</p></td>
-<td><p>Florida</p></td>
-<td><p>3</p></td>
-<td><p>Nebraska</p></td>
-<td><p>2</p></td>
-</tr>
-<tr><td><p>35</p></td>
-<td><p>Old El Paso Sun Bowl</p></td>
-<td><p>2026-12-31 14:00</p></td>
-<td><p>UCLA</p></td>
-<td><p>4.5</p></td>
-<td><p>SMU</p></td>
-<td><p>2</p></td>
-</tr>
-<tr><td><p>36</p></td>
-<td><p>Las Vegas Bowl</p></td>
-<td><p>2026-12-31 15:45</p></td>
-<td><p>Ole Miss</p></td>
-<td><p>1.5</p></td>
-<td><p>USC</p></td>
-<td><p>2</p></td>
-</tr>
-<tr><td><p>37</p></td>
-<td><p>Kinder's Texas Bowl</p></td>
-<td><p>2026-12-31 19:30</p></td>
-<td><p>Missouri</p></td>
-<td><p>3.5</p></td>
-<td><p>Baylor</p></td>
-<td><p>2</p></td>
-</tr>
-<tr><td><p>38</p></td>
-<td><p>CFP Quarterfinal (Cotton)</p></td>
-<td><p>2027-01-01 12:00</p></td>
-<td><p>Notre Dame</p></td>
-<td><p>0</p></td>
-<td><p>Tennessee/Iowa</p></td>
-<td><p>3</p></td>
-</tr>
-<tr><td><p>39</p></td>
-<td><p>CFP Quarterfinal (Peach)</p></td>
-<td><p>2027-01-01 16:00</p></td>
-<td><p>Georgia</p></td>
-<td><p>0</p></td>
-<td><p>BYU/Indiana</p></td>
-<td><p>3</p></td>
-</tr>
-<tr><td><p>40</p></td>
-<td><p>CFP Quarterfinal (Rose)</p></td>
-<td><p>2027-01-01 20:00</p></td>
-<td><p>Wake Forest</p></td>
-<td><p>0</p></td>
-<td><p>Texas/Boise State</p></td>
-<td><p>3</p></td>
-</tr>
-<tr><td><p>41</p></td>
-<td><p>Ethos Citrus Bowl</p></td>
-<td><p>2027-01-02 12:00</p></td>
-<td><p>Oklahoma</p></td>
-<td><p>4</p></td>
-<td><p>Wisconsin</p></td>
-<td><p>2</p></td>
-</tr>
-<tr><td><p>42</p></td>
-<td><p>SERVPRO First Responder Bowl</p></td>
-<td><p>2027-01-02 15:30</p></td>
-<td><p>Louisiana Tech</p></td>
-<td><p>1.5</p></td>
-<td><p>Memphis</p></td>
-<td><p>2</p></td>
-</tr>
-<tr><td><p>43</p></td>
-<td><p>Snoop Dogg Arizona Bowl</p></td>
-<td><p>2027-01-02 16:30</p></td>
-<td><p>North Dakota State</p></td>
-<td><p>10.5</p></td>
-<td><p>Ohio</p></td>
-<td><p>2</p></td>
-</tr>
-<tr><td><p>44</p></td>
-<td><p>AutoZone Liberty Bowl</p></td>
-<td><p>2027-01-02 19:30</p></td>
-<td><p>LSU</p></td>
-<td><p>6.5</p></td>
-<td><p>Iowa State</p></td>
-<td><p>2</p></td>
-</tr>
-<tr><td><p>45</p></td>
-<td><p>CFP Semifinal (Peach/Rose winners)</p></td>
-<td><p>2027-01-14 19:30</p></td>
-<td><p>Peach winner</p></td>
-<td><p>0</p></td>
-<td><p>Rose winner</p></td>
-<td><p>4</p></td>
-</tr>
-<tr><td><p>46</p></td>
-<td><p>CFP Semifinal (Fiesta/Cotton winners)</p></td>
-<td><p>2027-01-15 19:30</p></td>
-<td><p>Fiesta winner</p></td>
-<td><p>0</p></td>
-<td><p>Cotton winner</p></td>
-<td><p>4</p></td>
-</tr>
-<tr><td><p>47</p></td>
-<td><p>CFP National Championship</p></td>
-<td><p>2027-01-25 19:30</p></td>
-<td><p>Peach/Rose winner</p></td>
-<td><p>0</p></td>
-<td><p>Fiesta/Cotton winner</p></td>
-<td><p>5</p></td>
-</tr>
-</tbody>
-</table>
+<ul class="simple">
+<li><p><a class="reference external" href="delinquents/index.html">2026-27 Delinquents Bowl Pool</a></p>
+<ul>
+<li><p><a class="reference external" href="delinquents/bowls/index.html">Bowls</a></p></li>
+<li><p><a class="reference external" href="delinquents/cfp/index.html">CFP</a></p></li>
+<li><p><a class="reference external" href="delinquents/combined/index.html">Combined</a></p></li>
+</ul>
+</li>
+<li><p><a class="reference external" href="family/index.html">2026-27 Family Bowl Pool</a></p></li>
+</ul>
 </main>
 </body>
 </html>
