@@ -1,6 +1,6 @@
 **Sascha Picks Dogs**
 
-| Rank 1 of 21 · 0 pts · max 115
+| Rank 1 of 23 · 0 pts · max 115
 | `All rankings <../rankings.html>`__
 
 .. csv-table::

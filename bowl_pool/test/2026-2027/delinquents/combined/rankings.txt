@@ -1,6 +1,6 @@
-| *Last updated:  2026-12-15 16:46:06*
+| *Last updated:  2026-12-15 19:37:17*
 | *Last bowl scored:  none yet*
-| *Prize:  $90 (50% of the $180 pot, 18 entries × $10)*
+| *Prize:  $95 (50% of the $190 pot, 19 entries × $10)*
 
 .. csv-table::
    :header: "#", "Entry", "Pts", "Max", "TB"
@@ -23,6 +23,7 @@
    "1", "`Running through the Okra Patch <entrants/running-through-the-okra-patch.html>`__", "0", "97.5", "45"
    "1", "`The Bowl-tzmann Distribution <entrants/the-bowl-tzmann-distribution.html>`__", "0", "98.25", "47"
    "1", "`The Italian Stallion <entrants/the-italian-stallion.html>`__", "0", "98.75", "69"
+   "1", "`The Ultimate Warrior <entrants/the-ultimate-warrior.html>`__", "0", "97", "45"
    "1", "`Unprotected Sacks <entrants/unprotected-sacks.html>`__", "0", "94", "65"
 
 *Max* is the most points an entry can still finish with.

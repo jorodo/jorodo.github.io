@@ -1,4 +1,4 @@
-| *Last updated:  2026-12-15 16:46:08*
+| *Last updated:  2026-12-15 19:37:19*
 | *Last bowl scored:  none yet*
 
 .. csv-table::
@@ -13,11 +13,13 @@
    "1", "`Battle of the Bots <entrants/battle-of-the-bots.html>`__", "0", "93.25", "45"
    "1", "`Claw <entrants/claw.html>`__", "0", "88.5", "38"
    "1", "`D-bo <entrants/d-bo.html>`__", "0", "87", "41"
+   "1", "`Dave’s closing ceremony <entrants/dave-s-closing-ceremony.html>`__", "0", "94.75", "65"
    "1", "`ForAunt <entrants/foraunt.html>`__", "0", "88.25", "49"
    "1", "`GlamKam <entrants/glamkam.html>`__", "0", "90.75", "52"
    "1", "`I like them French fried potaters <entrants/i-like-them-french-fried-potaters.html>`__", "0", "89.75", "55"
    "1", "`kylodog <entrants/kylodog.html>`__", "0", "109", "54"
    "1", "`Mama Dawg <entrants/mama-dawg.html>`__", "0", "93.25", "41"
+   "1", "`Mama longhorn <entrants/mama-longhorn.html>`__", "0", "95.75", "71"
    "1", "`Mohawk <entrants/mohawk.html>`__", "0", "88.5", "38"
    "1", "`New Dad #1 <entrants/new-dad-1.html>`__", "0", "89.5", "56"
    "1", "`ooragub <entrants/ooragub.html>`__", "0", "93.25", "54"

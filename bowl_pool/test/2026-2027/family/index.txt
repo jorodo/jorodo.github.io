@@ -1,7 +1,7 @@
 **2026-27 Family Bowl Pool**
 
-| *Last updated:  2026-12-15 16:46:09*
-| *21 entries*
+| *Last updated:  2026-12-15 19:37:20*
+| *23 entries*
 
 .. csv-table::
    :header: "Prize", "Counts", "Games scored", "Leader"
