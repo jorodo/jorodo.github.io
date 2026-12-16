@@ -1,6 +1,6 @@
-| *Last updated:  2026-12-16 01:27:38*
+| *Last updated:  2026-12-16 15:01:26*
 | *Last bowl scored:  none yet*
-| *Prize:  $47.50 (25% of the $190 pot, 19 entries × $10)*
+| *Prize:  $50 (25% of the $200 pot, 20 entries × $10)*
 
 .. csv-table::
    :header: "#", "Entry", "Pts", "Max", "TB"
@@ -13,6 +13,7 @@
    "1", "`Bowl Movement <entrants/bowl-movement.html>`__", "0", "38", "48"
    "1", "`Darth Spiers <entrants/darth-spiers.html>`__", "0", "39", "42"
    "1", "`Double T <entrants/double-t.html>`__", "0", "38", "55"
+   "1", "`Fourth & Long Shots <entrants/fourth-long-shots.html>`__", "0", "38", "42"
    "1", "`Inconceivable! <entrants/inconceivable.html>`__", "0", "38", "40"
    "1", "`Joey Freshwater Fertility Clinic <entrants/joey-freshwater-fertility-clinic.html>`__", "0", "38", "60"
    "1", "`Kiffin's Kweef of Konfidence <entrants/kiffin-s-kweef-of-konfidence.html>`__", "0", "38", "55"

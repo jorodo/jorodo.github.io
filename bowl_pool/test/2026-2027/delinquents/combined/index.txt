@@ -1,9 +1,9 @@
 **2026-27 Delinquents Bowl Pool: Combined**
 
-| *Last updated:  2026-12-15 19:37:17*
-| *Last bowl scored:  none yet*
-| *Games scored:  0 of 47*
-| *Prize:  $95 (50% of the $190 pot)*
+| *Last updated:  2026-12-16 14:45:18*
+| *Last bowl scored:  Frisco Football Classic (North Texas vs. Buffalo)*
+| *Games scored:  2 of 47*
+| *Prize:  $100 (50% of the $200 pot)*
 
 - `Rankings <rankings.html>`_ (`csv <rankings.csv>`__) — tap a name to see that entry's picks
 - `Results <results.html>`_ (`csv <results.csv>`__)

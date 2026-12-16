@@ -1,6 +1,6 @@
 **Boilermaker Undertaker**
 
-| Rank 18 of 19 · 1 pts · max 49.75
+| Rank 18 of 20 · 1 pts · max 49.75
 | `All rankings <../rankings.html>`__
 
 .. csv-table::

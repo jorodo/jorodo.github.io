@@ -1,6 +1,6 @@
 **The Ultimate Warrior**
 
-| Rank 5 of 19 · 2 pts · max 97
+| Rank 5 of 20 · 2 pts · max 97
 | `All rankings <../rankings.html>`__
 
 .. csv-table::

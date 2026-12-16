@@ -1,6 +1,6 @@
 **Ags Eating Season**
 
-| Rank 5 of 19 · 2 pts · max 92.5
+| Rank 5 of 20 · 2 pts · max 92.5
 | `All rankings <../rankings.html>`__
 
 .. csv-table::

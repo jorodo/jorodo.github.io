@@ -1,6 +1,6 @@
 **Bowl Movement**
 
-| Rank 5 of 19 · 2 pts · max 57.5
+| Rank 5 of 20 · 2 pts · max 57.5
 | `All rankings <../rankings.html>`__
 
 .. csv-table::

@@ -1,12 +1,12 @@
-| *Last updated:  2026-12-16 01:27:37*
+| *Last updated:  2026-12-16 15:01:25*
 | *Last bowl scored:  Frisco Football Classic (North Texas vs. Buffalo)*
-| *Prize:  $47.50 (25% of the $190 pot, 19 entries × $10)*
+| *Prize:  $50 (25% of the $200 pot, 20 entries × $10)*
 
 .. csv-table::
    :header: "#", "Entry", "Pts", "Max", "TB", "Prize"
    :class: rankings
 
-   "1", "`Darth Spiers <entrants/darth-spiers.html>`__", "4", "52.25", "42", "$47.50"
+   "1", "`Darth Spiers <entrants/darth-spiers.html>`__", "4", "52.25", "42", "$50"
    "2", "`Inconceivable! <entrants/inconceivable.html>`__", "3", "50.25", "40", ""
    "2", "`My name is Inigo <entrants/my-name-is-inigo.html>`__", "3", "50.5", "42", ""
    "2", "`The Bowl-tzmann Distribution <entrants/the-bowl-tzmann-distribution.html>`__", "3", "59.25", "38", ""
@@ -25,6 +25,7 @@
    "5", "`Unprotected Sacks <entrants/unprotected-sacks.html>`__", "2", "55", "42", ""
    "18", "`Boilermaker Undertaker <entrants/boilermaker-undertaker.html>`__", "1", "49.75", "37", ""
    "18", "`Lincoln Riley's Belly Tat <entrants/lincoln-riley-s-belly-tat.html>`__", "1", "53.75", "46", ""
+   "20", "`Fourth & Long Shots <entrants/fourth-long-shots.html>`__", "0", "66.5", "32", ""
 
 *Max* is the most points an entry can still finish with.
 

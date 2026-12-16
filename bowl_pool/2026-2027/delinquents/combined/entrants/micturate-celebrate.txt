@@ -1,6 +1,6 @@
 **Micturate & Celebrate**
 
-| Rank 5 of 19 · 2 pts · max 97.25
+| Rank 5 of 20 · 2 pts · max 97.25
 | `All rankings <../rankings.html>`__
 
 .. csv-table::
