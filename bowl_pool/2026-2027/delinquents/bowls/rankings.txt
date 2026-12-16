@@ -1,30 +1,30 @@
-| *Last updated:  2026-12-15 21:55:59*
-| *Last bowl scored:  IS4S Salute to Veterans Bowl (Tulsa vs. Kennesaw State)*
+| *Last updated:  2026-12-16 01:27:37*
+| *Last bowl scored:  Frisco Football Classic (North Texas vs. Buffalo)*
 | *Prize:  $47.50 (25% of the $190 pot, 19 entries × $10)*
 
 .. csv-table::
    :header: "#", "Entry", "Pts", "Max", "TB", "Prize"
    :class: rankings
 
-   "1", "`Darth Spiers <entrants/darth-spiers.html>`__", "2", "52.25", "42", "$23.75"
-   "1", "`Micturate & Celebrate <entrants/micturate-celebrate.html>`__", "2", "60.75", "45", "$23.75"
-   "3", "`501c-3 and the Write Offs <entrants/501c-3-and-the-write-offs.html>`__", "1", "57.5", "35", ""
-   "3", "`Ags Eating Season <entrants/ags-eating-season.html>`__", "1", "54.5", "27", ""
-   "3", "`Arch Enemas <entrants/arch-enemas.html>`__", "1", "49.75", "38", ""
-   "3", "`Bowl Movement <entrants/bowl-movement.html>`__", "1", "57.5", "42", ""
-   "3", "`Double T <entrants/double-t.html>`__", "1", "56.5", "58", ""
-   "3", "`Inconceivable! <entrants/inconceivable.html>`__", "1", "50.25", "40", ""
-   "3", "`Joey Freshwater Fertility Clinic <entrants/joey-freshwater-fertility-clinic.html>`__", "1", "55.75", "30", ""
-   "3", "`Kiffin's Kweef of Konfidence <entrants/kiffin-s-kweef-of-konfidence.html>`__", "1", "50.75", "40", ""
-   "3", "`Lincoln Riley's Belly Tat <entrants/lincoln-riley-s-belly-tat.html>`__", "1", "56.25", "46", ""
-   "3", "`Mudd Butt <entrants/mudd-butt.html>`__", "1", "50.75", "45", ""
-   "3", "`My name is Inigo <entrants/my-name-is-inigo.html>`__", "1", "50.5", "42", ""
-   "3", "`Running through the Okra Patch <entrants/running-through-the-okra-patch.html>`__", "1", "58.5", "34", ""
-   "3", "`The Bowl-tzmann Distribution <entrants/the-bowl-tzmann-distribution.html>`__", "1", "59.25", "38", ""
-   "3", "`The Italian Stallion <entrants/the-italian-stallion.html>`__", "1", "60.75", "69", ""
-   "3", "`The Ultimate Warrior <entrants/the-ultimate-warrior.html>`__", "1", "59", "45", ""
-   "3", "`Unprotected Sacks <entrants/unprotected-sacks.html>`__", "1", "55", "42", ""
-   "19", "`Boilermaker Undertaker <entrants/boilermaker-undertaker.html>`__", "0", "49.75", "37", ""
+   "1", "`Darth Spiers <entrants/darth-spiers.html>`__", "4", "52.25", "42", "$47.50"
+   "2", "`Inconceivable! <entrants/inconceivable.html>`__", "3", "50.25", "40", ""
+   "2", "`My name is Inigo <entrants/my-name-is-inigo.html>`__", "3", "50.5", "42", ""
+   "2", "`The Bowl-tzmann Distribution <entrants/the-bowl-tzmann-distribution.html>`__", "3", "59.25", "38", ""
+   "5", "`501c-3 and the Write Offs <entrants/501c-3-and-the-write-offs.html>`__", "2", "57.5", "35", ""
+   "5", "`Ags Eating Season <entrants/ags-eating-season.html>`__", "2", "54.5", "27", ""
+   "5", "`Arch Enemas <entrants/arch-enemas.html>`__", "2", "49.75", "38", ""
+   "5", "`Bowl Movement <entrants/bowl-movement.html>`__", "2", "57.5", "42", ""
+   "5", "`Double T <entrants/double-t.html>`__", "2", "56.5", "58", ""
+   "5", "`Joey Freshwater Fertility Clinic <entrants/joey-freshwater-fertility-clinic.html>`__", "2", "55.75", "30", ""
+   "5", "`Kiffin's Kweef of Konfidence <entrants/kiffin-s-kweef-of-konfidence.html>`__", "2", "50.75", "40", ""
+   "5", "`Micturate & Celebrate <entrants/micturate-celebrate.html>`__", "2", "57.25", "45", ""
+   "5", "`Mudd Butt <entrants/mudd-butt.html>`__", "2", "50.75", "45", ""
+   "5", "`Running through the Okra Patch <entrants/running-through-the-okra-patch.html>`__", "2", "58.5", "34", ""
+   "5", "`The Italian Stallion <entrants/the-italian-stallion.html>`__", "2", "60.75", "69", ""
+   "5", "`The Ultimate Warrior <entrants/the-ultimate-warrior.html>`__", "2", "59", "45", ""
+   "5", "`Unprotected Sacks <entrants/unprotected-sacks.html>`__", "2", "55", "42", ""
+   "18", "`Boilermaker Undertaker <entrants/boilermaker-undertaker.html>`__", "1", "49.75", "37", ""
+   "18", "`Lincoln Riley's Belly Tat <entrants/lincoln-riley-s-belly-tat.html>`__", "1", "53.75", "46", ""
 
 *Max* is the most points an entry can still finish with.
 

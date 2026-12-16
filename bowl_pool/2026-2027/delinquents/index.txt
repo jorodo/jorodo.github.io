@@ -1,6 +1,6 @@
 **2026-27 Delinquents Bowl Pool**
 
-| *Last updated:  2026-12-15 21:56:01*
+| *Last updated:  2026-12-16 01:27:39*
 | *19 entries*
 | *Pot:  $190 (19 entries × $10) · Bowls 25% · CFP 25% · Combined 50%*
 
@@ -8,6 +8,6 @@
    :header: "Prize", "Counts", "Games scored", "Leader"
    :class: rankings
 
-   "`Bowls <bowls/index.html>`__", "Non-playoff bowls, sure things, bowl bonus questions", "1 of 36", "Darth Spiers, Micturate & Celebrate (2)"
+   "`Bowls <bowls/index.html>`__", "Non-playoff bowls, sure things, bowl bonus questions", "2 of 36", "Darth Spiers (4)"
    "`CFP <cfp/index.html>`__", "Playoff games, CFP bonus questions", "0 of 11", ""
-   "`Combined <combined/index.html>`__", "Everything", "1 of 47", "Darth Spiers, Micturate & Celebrate (2)"
+   "`Combined <combined/index.html>`__", "Everything", "2 of 47", "Darth Spiers (4)"
