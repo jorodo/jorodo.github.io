@@ -1,13 +1,13 @@
 **Double T**
 
-| Rank 1 of 19 · 0 pts · max 94.5
+| Rank 3 of 19 · 1 pts · max 94.5
 | `All rankings <../rankings.html>`__
 
 .. csv-table::
    :header: "#", "Game", "Pick", "Pts"
    :class: entrant
 
-   "1", "IS4S Salute to Veterans Bowl (Tulsa −7 vs. Kennesaw State)", "Tulsa", ""
+   "1", "IS4S Salute to Veterans Bowl (Tulsa −7 vs. Kennesaw State)", "Tulsa", "✓ 1"
    "2", "Frisco Football Classic (North Texas −11.5 vs. Buffalo)", "North Texas", ""
    "3", "TransPerfect San Juan Bowl (Fresno State −5.5 vs. South Alabama)", "South Alabama", ""
    "4", "CURE Auto Insurance Boca Raton Bowl (UConn −3 vs. Florida Atlantic)", "Florida Atlantic", ""

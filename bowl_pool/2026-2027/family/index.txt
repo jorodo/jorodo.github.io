@@ -1,12 +1,12 @@
 **2026-27 Family Bowl Pool**
 
-| *Last updated:  2026-12-15 19:38:42*
+| *Last updated:  2026-12-15 21:56:03*
 | *23 entries*
 
 .. csv-table::
    :header: "Prize", "Counts", "Games scored", "Leader"
    :class: rankings
 
-   "`Bowls <bowls/index.html>`__", "Non-playoff bowls, sure things, bowl bonus questions", "0 of 36", ""
+   "`Bowls <bowls/index.html>`__", "Non-playoff bowls, sure things, bowl bonus questions", "1 of 36", "Mama longhorn, The Midnight Muncher (2)"
    "`CFP <cfp/index.html>`__", "Playoff games, CFP bonus questions", "0 of 11", ""
-   "`Combined <combined/index.html>`__", "Everything", "0 of 47", ""
+   "`Combined <combined/index.html>`__", "Everything", "1 of 47", "Mama longhorn, The Midnight Muncher (2)"

@@ -1,8 +1,8 @@
 **2026-27 Delinquents Bowl Pool: Combined**
 
-| *Last updated:  2026-12-15 19:38:40*
-| *Last bowl scored:  none yet*
-| *Games scored:  0 of 47*
+| *Last updated:  2026-12-15 21:56:01*
+| *Last bowl scored:  IS4S Salute to Veterans Bowl (Tulsa vs. Kennesaw State)*
+| *Games scored:  1 of 47*
 | *Prize:  $95 (50% of the $190 pot)*
 
 - `Rankings <rankings.html>`_ (`csv <rankings.csv>`__) — tap a name to see that entry's picks

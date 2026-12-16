@@ -1,13 +1,13 @@
 **Shot in the Dark**
 
-| Rank 1 of 23 · 0 pts · max 98
+| Rank 19 of 23 · 0 pts · max 96.5
 | `All rankings <../rankings.html>`__
 
 .. csv-table::
    :header: "#", "Game", "Pick", "Pts"
    :class: entrant
 
-   "1", "IS4S Salute to Veterans Bowl (Tulsa −7 vs. Kennesaw State)", "Kennesaw State", ""
+   "1", "IS4S Salute to Veterans Bowl (Tulsa −7 vs. Kennesaw State)", "Kennesaw State", "✗"
    "2", "Frisco Football Classic (North Texas −11.5 vs. Buffalo)", "North Texas", ""
    "3", "TransPerfect San Juan Bowl (Fresno State −5.5 vs. South Alabama)", "Fresno State", ""
    "4", "CURE Auto Insurance Boca Raton Bowl (UConn −3 vs. Florida Atlantic)", "UConn", ""
