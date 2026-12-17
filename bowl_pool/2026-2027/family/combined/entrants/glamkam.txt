@@ -1,6 +1,6 @@
 **GlamKam**
 
-| Rank 8 of 23 · 2 pts · max 90.75
+| Rank 8 of 24 · 2 pts · max 90.75
 | `All rankings <../rankings.html>`__
 
 .. csv-table::

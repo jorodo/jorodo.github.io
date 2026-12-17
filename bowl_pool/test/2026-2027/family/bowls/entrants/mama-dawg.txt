@@ -1,6 +1,6 @@
 **Mama Dawg**
 
-| Rank 18 of 23 · 1 pts · max 52.75
+| Rank 18 of 24 · 1 pts · max 52.75
 | `All rankings <../rankings.html>`__
 
 .. csv-table::

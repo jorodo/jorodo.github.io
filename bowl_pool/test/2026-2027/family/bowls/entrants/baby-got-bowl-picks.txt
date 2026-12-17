@@ -1,6 +1,6 @@
 **Baby Got Bowl Picks**
 
-| Rank 18 of 23 · 1 pts · max 62.25
+| Rank 18 of 24 · 1 pts · max 62.25
 | `All rankings <../rankings.html>`__
 
 .. csv-table::

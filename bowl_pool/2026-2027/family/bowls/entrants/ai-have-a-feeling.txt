@@ -1,6 +1,6 @@
 **AI Have a Feeling**
 
-| Rank 8 of 23 · 2 pts · max 51.25
+| Rank 8 of 24 · 2 pts · max 51.25
 | `All rankings <../rankings.html>`__
 
 .. csv-table::

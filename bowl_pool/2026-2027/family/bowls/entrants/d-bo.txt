@@ -1,6 +1,6 @@
 **D-bo**
 
-| Rank 8 of 23 · 2 pts · max 49
+| Rank 8 of 24 · 2 pts · max 49
 | `All rankings <../rankings.html>`__
 
 .. csv-table::

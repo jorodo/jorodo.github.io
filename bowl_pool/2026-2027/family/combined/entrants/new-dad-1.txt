@@ -1,6 +1,6 @@
 **New Dad #1**
 
-| Rank 8 of 23 · 2 pts · max 89.5
+| Rank 8 of 24 · 2 pts · max 89.5
 | `All rankings <../rankings.html>`__
 
 .. csv-table::

@@ -1,6 +1,6 @@
 **Vibe Picked**
 
-| Rank 2 of 23 · 3 pts · max 49.75
+| Rank 2 of 24 · 3 pts · max 49.75
 | `All rankings <../rankings.html>`__
 
 .. csv-table::

@@ -1,4 +1,4 @@
-| *Last updated:  2026-12-16 15:01:28*
+| *Last updated:  2026-12-16 19:22:10*
 | *Last bowl scored:  Frisco Football Classic (North Texas vs. Buffalo)*
 
 .. csv-table::
@@ -28,6 +28,7 @@
    "18", "`Shot in the Dark <entrants/shot-in-the-dark.html>`__", "1", "53.5", "49"
    "22", "`kylodog <entrants/kylodog.html>`__", "0", "65", "43"
    "22", "`Sascha Picks Dogs <entrants/sascha-picks-dogs.html>`__", "0", "66", "42"
+   "22", "`Thingo-ba-dingo <entrants/thingo-ba-dingo.html>`__", "0", "57", "41"
 
 *Max* is the most points an entry can still finish with.
 

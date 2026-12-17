@@ -1,6 +1,6 @@
 **ooragub**
 
-| Rank 8 of 23 · 2 pts · max 54.25
+| Rank 8 of 24 · 2 pts · max 54.25
 | `All rankings <../rankings.html>`__
 
 .. csv-table::

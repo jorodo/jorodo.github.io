@@ -1,6 +1,6 @@
 **Arch Support**
 
-| Rank 8 of 23 · 2 pts · max 87.75
+| Rank 8 of 24 · 2 pts · max 87.75
 | `All rankings <../rankings.html>`__
 
 .. csv-table::

@@ -1,6 +1,6 @@
 **kylodog**
 
-| Rank 22 of 23 · 0 pts · max 65
+| Rank 22 of 24 · 0 pts · max 65
 | `All rankings <../rankings.html>`__
 
 .. csv-table::
