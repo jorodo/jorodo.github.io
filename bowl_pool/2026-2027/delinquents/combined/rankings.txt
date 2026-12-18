@@ -1,4 +1,4 @@
-| *Last updated:  2026-12-18 14:02:52*
+| *Last updated:  2026-12-18 14:15:51*
 | *Last bowl scored:  CURE Auto Insurance Boca Raton Bowl (UConn vs. Florida Atlantic)*
 | *Prize:  $100 (50% of the $200 pot, 20 entries × $10)*
 
@@ -11,7 +11,7 @@
    "3", "`Ags Eating Season <entrants/ags-eating-season.html>`__", "4", "92.5", "37", ""
    "3", "`Arch Enemas <entrants/arch-enemas.html>`__", "4", "87.75", "49", ""
    "3", "`Bowl Movement <entrants/bowl-movement.html>`__", "4", "95.5", "48", ""
-   "3", "`Darth Spiers <entrants/darth-spiers.html>`__", "4", "88.5", "42", ""
+   "3", "`Darth Spiers <entrants/darth-spiers.html>`__", "4", "89.5", "42", ""
    "3", "`Joey Freshwater Fertility Clinic <entrants/joey-freshwater-fertility-clinic.html>`__", "4", "92.5", "60", ""
    "3", "`Kiffin's Kweef of Konfidence <entrants/kiffin-s-kweef-of-konfidence.html>`__", "4", "88.75", "55", ""
    "3", "`My name is Inigo <entrants/my-name-is-inigo.html>`__", "4", "87.25", "42", ""
