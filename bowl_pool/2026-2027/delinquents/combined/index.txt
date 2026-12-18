@@ -1,8 +1,8 @@
 **2026-27 Delinquents Bowl Pool: Combined**
 
-| *Last updated:  2026-12-16 22:34:09*
-| *Last bowl scored:  TransPerfect San Juan Bowl (Fresno State vs. South Alabama)*
-| *Games scored:  3 of 47*
+| *Last updated:  2026-12-18 14:02:52*
+| *Last bowl scored:  CURE Auto Insurance Boca Raton Bowl (UConn vs. Florida Atlantic)*
+| *Games scored:  4 of 47*
 | *Prize:  $100 (50% of the $200 pot)*
 
 - `Rankings <rankings.html>`_ (`csv <rankings.csv>`__) — tap a name to see that entry's picks
