@@ -1,6 +1,6 @@
 **#NonnaBear**
 
-| Rank 12 of 24 · 3 pts · max 88.75
+| Rank 8 of 24 · 5 pts · max 88.75
 | `All rankings <../rankings.html>`__
 
 .. csv-table::
@@ -11,7 +11,7 @@
    "2", "Frisco Football Classic (North Texas −11.5 vs. Buffalo)", "North Texas ★", "✓ 2"
    "3", "TransPerfect San Juan Bowl (Fresno State −5.5 vs. South Alabama)", "South Alabama", "✗"
    "4", "CURE Auto Insurance Boca Raton Bowl (UConn −3 vs. Florida Atlantic)", "Florida Atlantic", "✗"
-   "5", "Union Home Mortgage Gasparilla Bowl (Alabama −13.5 vs. Cincinnati)", "Alabama ★", ""
+   "5", "Union Home Mortgage Gasparilla Bowl (Alabama −13.5 vs. Cincinnati)", "Alabama ★", "✓ 2"
    "6", "CFP First Round (at BYU) (BYU −1.5 vs. Indiana)", "BYU", ""
    "7", "CFP First Round (at Tennessee) (Tennessee −4 vs. Iowa)", "Tennessee", ""
    "8", "CFP First Round (at Texas) (Texas −20.5 vs. Boise State)", "Texas", ""

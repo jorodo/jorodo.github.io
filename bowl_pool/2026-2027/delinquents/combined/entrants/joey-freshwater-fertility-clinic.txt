@@ -1,6 +1,6 @@
 **Joey Freshwater Fertility Clinic**
 
-| Rank 3 of 20 · 4 pts · max 92.5
+| Rank 6 of 21 · 5 pts · max 92.5
 | `All rankings <../rankings.html>`__
 
 .. csv-table::
@@ -11,7 +11,7 @@
    "2", "Frisco Football Classic (North Texas −11.5 vs. Buffalo)", "North Texas", "✓ 1"
    "3", "TransPerfect San Juan Bowl (Fresno State −5.5 vs. South Alabama)", "Fresno State ★", "✓ 2"
    "4", "CURE Auto Insurance Boca Raton Bowl (UConn −3 vs. Florida Atlantic)", "Florida Atlantic", "✗"
-   "5", "Union Home Mortgage Gasparilla Bowl (Alabama −13.5 vs. Cincinnati)", "Alabama", ""
+   "5", "Union Home Mortgage Gasparilla Bowl (Alabama −13.5 vs. Cincinnati)", "Alabama", "✓ 1"
    "6", "CFP First Round (at BYU) (BYU −1.5 vs. Indiana)", "Indiana", ""
    "7", "CFP First Round (at Tennessee) (Tennessee −4 vs. Iowa)", "Tennessee", ""
    "8", "CFP First Round (at Texas) (Texas −20.5 vs. Boise State)", "Texas", ""

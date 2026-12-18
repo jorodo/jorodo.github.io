@@ -1,13 +1,13 @@
 **2026-27 Delinquents Bowl Pool**
 
-| *Last updated:  2026-12-18 14:15:52*
-| *20 entries*
-| *Pot:  $200 (20 entries × $10) · Bowls 25% · CFP 25% · Combined 50%*
+| *Last updated:  2026-12-18 17:25:17*
+| *21 entries*
+| *Pot:  $210 (21 entries × $10) · Bowls 25% · CFP 25% · Combined 50%*
 
 .. csv-table::
    :header: "Prize", "Counts", "Games scored", "Leader"
    :class: rankings
 
-   "`Bowls <bowls/index.html>`__", "Non-playoff bowls, sure things, bowl bonus questions", "4 of 36", "Inconceivable!, The Bowl-tzmann Distribution (5)"
+   "`Bowls <bowls/index.html>`__", "Non-playoff bowls, sure things, bowl bonus questions", "5 of 36", "Inconceivable!, The Bowl-tzmann Distribution (7)"
    "`CFP <cfp/index.html>`__", "Playoff games, CFP bonus questions", "0 of 11", ""
-   "`Combined <combined/index.html>`__", "Everything", "4 of 47", "Inconceivable!, The Bowl-tzmann Distribution (5)"
+   "`Combined <combined/index.html>`__", "Everything", "5 of 47", "Inconceivable!, The Bowl-tzmann Distribution (7)"

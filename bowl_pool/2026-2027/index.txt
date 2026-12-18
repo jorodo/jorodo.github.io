@@ -1,20 +1,20 @@
 **2026-27 Bowl Pool**
 
-| *Last updated:  2026-12-18 14:15:54*
+| *Last updated:  2026-12-18 17:25:19*
 
 - `2026-27 Delinquents Bowl Pool <delinquents/index.html>`__
 
-  - `Bowls <delinquents/bowls/index.html>`__ — leader: Inconceivable!, The Bowl-tzmann Distribution (5)
+  - `Bowls <delinquents/bowls/index.html>`__ — leader: Inconceivable!, The Bowl-tzmann Distribution (7)
 
   - `CFP <delinquents/cfp/index.html>`__
 
-  - `Combined <delinquents/combined/index.html>`__ — leader: Inconceivable!, The Bowl-tzmann Distribution (5)
+  - `Combined <delinquents/combined/index.html>`__ — leader: Inconceivable!, The Bowl-tzmann Distribution (7)
 
 - `2026-27 Family Bowl Pool <family/index.html>`__
 
-  - `Bowls <family/bowls/index.html>`__ — leader: Claw, D-bo, Mohawk, Stripe, The Midnight Muncher, Vibe Picked (5)
+  - `Bowls <family/bowls/index.html>`__ — leader: Claw, Mohawk, Stripe, Vibe Picked (7)
 
   - `CFP <family/cfp/index.html>`__
 
-  - `Combined <family/combined/index.html>`__ — leader: Claw, D-bo, Mohawk, Stripe, The Midnight Muncher, Vibe Picked (5)
+  - `Combined <family/combined/index.html>`__ — leader: Claw, Mohawk, Stripe, Vibe Picked (7)
 

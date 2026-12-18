@@ -1,6 +1,6 @@
 **Darth Spiers**
 
-| Rank 3 of 20 · 4 pts · max 49.5
+| Rank 6 of 21 · 5 pts · max 49.5
 | `All rankings <../rankings.html>`__
 
 .. csv-table::
@@ -11,7 +11,7 @@
    "2", "Frisco Football Classic (North Texas −11.5 vs. Buffalo)", "North Texas ★", "✓ 2"
    "3", "TransPerfect San Juan Bowl (Fresno State −5.5 vs. South Alabama)", "South Alabama", "✗"
    "4", "CURE Auto Insurance Boca Raton Bowl (UConn −3 vs. Florida Atlantic)", "Florida Atlantic", "✗"
-   "5", "Union Home Mortgage Gasparilla Bowl (Alabama −13.5 vs. Cincinnati)", "Alabama", ""
+   "5", "Union Home Mortgage Gasparilla Bowl (Alabama −13.5 vs. Cincinnati)", "Alabama", "✓ 1"
    "10", "Myrtle Beach Bowl (App State −3 vs. Middle Tennessee)", "Middle Tennessee", ""
    "11", "Famous Idaho Potato Bowl (Texas State −12.5 vs. Western Michigan)", "Texas State", ""
    "12", "Sanders Grossman Law Puerto Rico Bowl (Delaware −3 vs. Miami (OH))", "Miami (OH)", ""

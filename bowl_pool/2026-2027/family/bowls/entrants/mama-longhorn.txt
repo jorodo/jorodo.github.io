@@ -1,6 +1,6 @@
 **Mama longhorn**
 
-| Rank 12 of 24 · 3 pts · max 53
+| Rank 8 of 24 · 5 pts · max 53
 | `All rankings <../rankings.html>`__
 
 .. csv-table::
@@ -11,7 +11,7 @@
    "2", "Frisco Football Classic (North Texas −11.5 vs. Buffalo)", "Buffalo", "✗"
    "3", "TransPerfect San Juan Bowl (Fresno State −5.5 vs. South Alabama)", "Fresno State", "✓ 1"
    "4", "CURE Auto Insurance Boca Raton Bowl (UConn −3 vs. Florida Atlantic)", "Florida Atlantic", "✗"
-   "5", "Union Home Mortgage Gasparilla Bowl (Alabama −13.5 vs. Cincinnati)", "Alabama ★", ""
+   "5", "Union Home Mortgage Gasparilla Bowl (Alabama −13.5 vs. Cincinnati)", "Alabama ★", "✓ 2"
    "10", "Myrtle Beach Bowl (App State −3 vs. Middle Tennessee)", "App State", ""
    "11", "Famous Idaho Potato Bowl (Texas State −12.5 vs. Western Michigan)", "Western Michigan", ""
    "12", "Sanders Grossman Law Puerto Rico Bowl (Delaware −3 vs. Miami (OH))", "Miami (OH) ★", ""

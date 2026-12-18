@@ -1,9 +1,9 @@
 **2026-27 Delinquents Bowl Pool: Bowls**
 
-| *Last updated:  2026-12-18 14:15:50*
-| *Last bowl scored:  CURE Auto Insurance Boca Raton Bowl (UConn vs. Florida Atlantic)*
-| *Games scored:  4 of 36*
-| *Prize:  $50 (25% of the $200 pot)*
+| *Last updated:  2026-12-18 17:25:16*
+| *Last bowl scored:  Union Home Mortgage Gasparilla Bowl (Alabama vs. Cincinnati)*
+| *Games scored:  5 of 36*
+| *Prize:  $52.50 (25% of the $210 pot)*
 
 - `Rankings <rankings.html>`_ (`csv <rankings.csv>`__) — tap a name to see that entry's picks
 - `Results <results.html>`_ (`csv <results.csv>`__)

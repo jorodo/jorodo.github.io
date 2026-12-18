@@ -1,12 +1,13 @@
 .. csv-table:: 
    :class: wide
-   :header: "ID", "Bowl Name", "Favorite", "Underdog", "Spread", "501c-3 and the Write Offs", "Ags Eating Season", "Arch Enemas", "Boilermaker Undertaker", "Bowl Movement", "Darth Spiers", "Double T", "Fourth & Long Shots", "Inconceivable!", "Joey Freshwater Fertility Clinic", "Kiffin's Kweef of Konfidence", "Lincoln Riley's Belly Tat", "Micturate & Celebrate", "Mudd Butt", "My name is Inigo", "Running through the Okra Patch", "The Bowl-tzmann Distribution", "The Italian Stallion", "The Ultimate Warrior", "Unprotected Sacks"
+   :header: "ID", "Bowl Name", "Favorite", "Underdog", "Spread", "501c-3 and the Write Offs", "Ags Eating Season", "Arch Enemas", "Boilermaker Undertaker", "Bowl Movement", "Darth Spiers", "Double T", "Fourth & Long Shots", "Inconceivable!", "Joey Freshwater Fertility Clinic", "Kiffin's Kweef of Konfidence", "Lincoln Riley's Belly Tat", "Micturate & Celebrate", "Mudd Butt", "My name is Inigo", "Punt Intended", "Running through the Okra Patch", "The Bowl-tzmann Distribution", "The Italian Stallion", "The Ultimate Warrior", "Unprotected Sacks"
 
-   "1", "IS4S Salute to Veterans Bowl", "Tulsa", "Kennesaw State", "7.0", "1.0", "1.0", "1.0", "0.0", "1.0", "2.0\ :sup:`*`", "1.0", "0.0", "1.0", "1.0", "1.0", "1.0", "2.0\ :sup:`*`", "1.0", "1.0", "1.0", "1.0", "1.0", "1.0", "1.0"
-   "2", "Frisco Football Classic", "North Texas", "Buffalo", "11.5", "1.0", "1.0", "1.0", "1.0", "1.0", "2.0\ :sup:`*`", "1.0", "0.0", "2.0\ :sup:`*`", "1.0", "1.0", "0.0", "0.0", "1.0", "2.0\ :sup:`*`", "1.0", "2.0\ :sup:`*`", "1.0", "1.0", "1.0"
-   "3", "TransPerfect San Juan Bowl", "Fresno State", "South Alabama", "5.5", "0.0", "1.0", "1.0", "0.0", "1.0", "0.0", "0.0", "0.0", "1.0", "2.0\ :sup:`*`", "1.0", "1.0", "0.0", "0.0", "1.0", "1.0", "1.0", "1.0", "0.0", "0.0"
-   "4", "CURE Auto Insurance Boca Raton Bowl", "UConn", "Florida Atlantic", "3.0", "0.0", "1.0", "1.0", "1.0", "1.0", "0.0", "0.0", "0.0", "1.0", "0.0", "1.0", "1.0", "0.0", "1.0", "0.0", "1.0", "1.0", "0.0", "0.0", "0.0"
-   "**Totals**", " ", " ", " ", " ", "**2.0**", "**4.0**", "**4.0**", "**2.0**", "**4.0**", "**4.0**", "**2.0**", "**0.0**", "**5.0**", "**4.0**", "**4.0**", "**3.0**", "**2.0**", "**3.0**", "**4.0**", "**4.0**", "**5.0**", "**3.0**", "**2.0**", "**2.0**"
+   "1", "IS4S Salute to Veterans Bowl", "Tulsa", "Kennesaw State", "7.0", "1.0", "1.0", "1.0", "0.0", "1.0", "2.0\ :sup:`*`", "1.0", "0.0", "1.0", "1.0", "1.0", "1.0", "2.0\ :sup:`*`", "1.0", "1.0", "0.0", "1.0", "1.0", "1.0", "1.0", "1.0"
+   "2", "Frisco Football Classic", "North Texas", "Buffalo", "11.5", "1.0", "1.0", "1.0", "1.0", "1.0", "2.0\ :sup:`*`", "1.0", "0.0", "2.0\ :sup:`*`", "1.0", "1.0", "0.0", "0.0", "1.0", "2.0\ :sup:`*`", "0.0", "1.0", "2.0\ :sup:`*`", "1.0", "1.0", "1.0"
+   "3", "TransPerfect San Juan Bowl", "Fresno State", "South Alabama", "5.5", "0.0", "1.0", "1.0", "0.0", "1.0", "0.0", "0.0", "0.0", "1.0", "2.0\ :sup:`*`", "1.0", "1.0", "0.0", "0.0", "1.0", "0.0", "1.0", "1.0", "1.0", "0.0", "0.0"
+   "4", "CURE Auto Insurance Boca Raton Bowl", "UConn", "Florida Atlantic", "3.0", "0.0", "1.0", "1.0", "1.0", "1.0", "0.0", "0.0", "0.0", "1.0", "0.0", "1.0", "1.0", "0.0", "1.0", "0.0", "0.0", "1.0", "1.0", "0.0", "0.0", "0.0"
+   "5", "Union Home Mortgage Gasparilla Bowl", "Alabama", "Cincinnati", "13.5", "1.0", "1.0", "2.0\ :sup:`*`", "2.0\ :sup:`*`", "1.0", "1.0", "0.0", "0.0", "2.0\ :sup:`*`", "1.0", "2.0\ :sup:`*`", "0.0", "1.0", "1.0", "2.0\ :sup:`*`", "0.0", "1.0", "2.0\ :sup:`*`", "1.0", "1.0", "1.0"
+   "**Totals**", " ", " ", " ", " ", "**3.0**", "**5.0**", "**6.0**", "**4.0**", "**5.0**", "**5.0**", "**2.0**", "**0.0**", "**7.0**", "**5.0**", "**6.0**", "**3.0**", "**3.0**", "**4.0**", "**6.0**", "**0.0**", "**5.0**", "**7.0**", "**4.0**", "**3.0**", "**3.0**"
 
 \* *Includes sure thing bowl bonus point*
 
