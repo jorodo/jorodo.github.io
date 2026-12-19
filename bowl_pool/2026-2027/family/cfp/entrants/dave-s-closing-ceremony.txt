@@ -1,19 +1,19 @@
 **Dave’s closing ceremony**
 
-| Rank 1 of 24 · 0 pts · max 39
+| Rank 1 of 24 · 2 pts · max 39
 | `All rankings <../rankings.html>`__
 
 .. csv-table::
    :header: "#", "Game", "Pick", "Pts"
    :class: entrant
 
-   "6", "CFP First Round (at BYU) (BYU −1.5 vs. Indiana)", "BYU", ""
+   "6", "CFP First Round (at BYU) (BYU −1.5 vs. Indiana)", "BYU", "✓ 2"
    "7", "CFP First Round (at Tennessee) (Tennessee −4 vs. Iowa)", "Tennessee", ""
    "8", "CFP First Round (at Texas) (Texas −20.5 vs. Boise State)", "Texas", ""
    "9", "CFP First Round (at Miami) (Miami −7 vs. Texas Tech)", "Texas Tech", ""
    "33", "CFP Quarterfinal (Fiesta) (Utah vs. Miami/Texas Tech)", "Texas Tech", ""
    "38", "CFP Quarterfinal (Cotton) (Notre Dame vs. Tennessee/Iowa)", "Notre Dame", ""
-   "39", "CFP Quarterfinal (Peach) (Georgia vs. BYU/Indiana)", "Georgia", ""
+   "39", "CFP Quarterfinal (Peach) (Georgia vs. BYU)", "Georgia", ""
    "40", "CFP Quarterfinal (Rose) (Wake Forest vs. Texas/Boise State)", "Texas", ""
    "45", "CFP Semifinal (Peach/Rose winners) (Peach winner vs. Rose winner)", "Georgia", ""
    "46", "CFP Semifinal (Fiesta/Cotton winners) (Fiesta winner vs. Cotton winner)", "Texas Tech", ""

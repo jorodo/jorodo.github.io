@@ -1,6 +1,6 @@
 **2026-27 Family Bowl Pool**
 
-| *Last updated:  2026-12-18 17:25:19*
+| *Last updated:  2026-12-18 22:53:31*
 | *24 entries*
 
 .. csv-table::
@@ -8,5 +8,5 @@
    :class: rankings
 
    "`Bowls <bowls/index.html>`__", "Non-playoff bowls, sure things, bowl bonus questions", "5 of 36", "Claw, Mohawk, Stripe, Vibe Picked (7)"
-   "`CFP <cfp/index.html>`__", "Playoff games, CFP bonus questions", "0 of 11", ""
-   "`Combined <combined/index.html>`__", "Everything", "5 of 47", "Claw, Mohawk, Stripe, Vibe Picked (7)"
+   "`CFP <cfp/index.html>`__", "Playoff games, CFP bonus questions", "1 of 11", "#NonnaBear, Arch Support, Baby Got Bowl Picks, Battle of the Bots, Dave’s closing ceremony, ForAunt, GlamKam, kylodog, Sascha Picks Dogs, Shot in the Dark, Stripe, Vibe Picked (2)"
+   "`Combined <combined/index.html>`__", "Everything", "6 of 47", "Stripe, Vibe Picked (9)"

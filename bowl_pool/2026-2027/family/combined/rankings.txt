@@ -1,34 +1,34 @@
-| *Last updated:  2026-12-18 17:25:19*
-| *Last bowl scored:  Union Home Mortgage Gasparilla Bowl (Alabama vs. Cincinnati)*
+| *Last updated:  2026-12-18 22:53:30*
+| *Last bowl scored:  CFP First Round (at BYU) (BYU vs. Indiana)*
 
 .. csv-table::
    :header: "#", "Entry", "Pts", "Max", "TB"
    :class: rankings
 
-   "1", "`Claw <entrants/claw.html>`__", "7", "88.5", "38"
-   "1", "`Mohawk <entrants/mohawk.html>`__", "7", "88.5", "38"
-   "1", "`Stripe <entrants/stripe.html>`__", "7", "88.25", "40"
-   "1", "`Vibe Picked <entrants/vibe-picked.html>`__", "7", "87.75", "48"
-   "5", "`Arch Support <entrants/arch-support.html>`__", "6", "87.75", "49"
-   "5", "`D-bo <entrants/d-bo.html>`__", "6", "87", "41"
-   "5", "`I like them French fried potaters <entrants/i-like-them-french-fried-potaters.html>`__", "6", "89.75", "55"
-   "8", "`#NonnaBear <entrants/nonnabear.html>`__", "5", "88.75", "49"
-   "8", "`AI Have a Feeling <entrants/ai-have-a-feeling.html>`__", "5", "88.75", "52"
-   "8", "`Anyone but georgia <entrants/anyone-but-georgia.html>`__", "5", "92.25", "51"
-   "8", "`Dave’s closing ceremony <entrants/dave-s-closing-ceremony.html>`__", "5", "94.75", "65"
-   "8", "`ForAunt <entrants/foraunt.html>`__", "5", "87", "49"
-   "8", "`Mama longhorn <entrants/mama-longhorn.html>`__", "5", "92", "71"
-   "8", "`The Midnight Muncher <entrants/the-midnight-muncher.html>`__", "5", "88.5", "43"
-   "15", "`Battle of the Bots <entrants/battle-of-the-bots.html>`__", "4", "90.25", "45"
-   "15", "`GlamKam <entrants/glamkam.html>`__", "4", "89.25", "52"
-   "15", "`New Dad #1 <entrants/new-dad-1.html>`__", "4", "86.75", "56"
-   "15", "`Shot in the Dark <entrants/shot-in-the-dark.html>`__", "4", "96.5", "64"
-   "19", "`ooragub <entrants/ooragub.html>`__", "3", "89.5", "54"
-   "20", "`Baby Got Bowl Picks <entrants/baby-got-bowl-picks.html>`__", "2", "97.25", "59"
-   "20", "`Mama Dawg <entrants/mama-dawg.html>`__", "2", "87", "41"
-   "20", "`Thingo-ba-dingo <entrants/thingo-ba-dingo.html>`__", "2", "93.25", "51"
-   "23", "`kylodog <entrants/kylodog.html>`__", "0", "96.75", "54"
-   "23", "`Sascha Picks Dogs <entrants/sascha-picks-dogs.html>`__", "0", "103.75", "60"
+   "1", "`Stripe <entrants/stripe.html>`__", "9", "88.25", "40"
+   "1", "`Vibe Picked <entrants/vibe-picked.html>`__", "9", "87.75", "48"
+   "3", "`Arch Support <entrants/arch-support.html>`__", "8", "87.75", "49"
+   "4", "`#NonnaBear <entrants/nonnabear.html>`__", "7", "88.75", "49"
+   "4", "`Claw <entrants/claw.html>`__", "7", "86.5", "38"
+   "4", "`Dave’s closing ceremony <entrants/dave-s-closing-ceremony.html>`__", "7", "94.75", "65"
+   "4", "`ForAunt <entrants/foraunt.html>`__", "7", "87", "49"
+   "4", "`Mohawk <entrants/mohawk.html>`__", "7", "86.5", "38"
+   "9", "`Battle of the Bots <entrants/battle-of-the-bots.html>`__", "6", "90.25", "45"
+   "9", "`D-bo <entrants/d-bo.html>`__", "6", "85", "41"
+   "9", "`GlamKam <entrants/glamkam.html>`__", "6", "89.25", "52"
+   "9", "`I like them French fried potaters <entrants/i-like-them-french-fried-potaters.html>`__", "6", "87.75", "55"
+   "9", "`Shot in the Dark <entrants/shot-in-the-dark.html>`__", "6", "96.5", "64"
+   "14", "`AI Have a Feeling <entrants/ai-have-a-feeling.html>`__", "5", "86.75", "52"
+   "14", "`Anyone but georgia <entrants/anyone-but-georgia.html>`__", "5", "90.25", "51"
+   "14", "`Mama longhorn <entrants/mama-longhorn.html>`__", "5", "90", "71"
+   "14", "`The Midnight Muncher <entrants/the-midnight-muncher.html>`__", "5", "86.5", "43"
+   "18", "`Baby Got Bowl Picks <entrants/baby-got-bowl-picks.html>`__", "4", "97.25", "59"
+   "18", "`New Dad #1 <entrants/new-dad-1.html>`__", "4", "84.75", "56"
+   "20", "`ooragub <entrants/ooragub.html>`__", "3", "87.5", "54"
+   "21", "`kylodog <entrants/kylodog.html>`__", "2", "96.75", "54"
+   "21", "`Mama Dawg <entrants/mama-dawg.html>`__", "2", "85", "41"
+   "21", "`Sascha Picks Dogs <entrants/sascha-picks-dogs.html>`__", "2", "103.75", "60"
+   "21", "`Thingo-ba-dingo <entrants/thingo-ba-dingo.html>`__", "2", "91.25", "51"
 
 *Max* is the most points an entry can still finish with.
 

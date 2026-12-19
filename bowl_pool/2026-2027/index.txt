@@ -1,20 +1,20 @@
 **2026-27 Bowl Pool**
 
-| *Last updated:  2026-12-18 17:25:19*
+| *Last updated:  2026-12-18 22:53:31*
 
 - `2026-27 Delinquents Bowl Pool <delinquents/index.html>`__
 
   - `Bowls <delinquents/bowls/index.html>`__ — leader: Inconceivable!, The Bowl-tzmann Distribution (7)
 
-  - `CFP <delinquents/cfp/index.html>`__
+  - `CFP <delinquents/cfp/index.html>`__ — leader: Arch Enemas, Boilermaker Undertaker, Bowl Movement, Double T, Fourth & Long Shots, The Bowl-tzmann Distribution (2)
 
-  - `Combined <delinquents/combined/index.html>`__ — leader: Inconceivable!, The Bowl-tzmann Distribution (7)
+  - `Combined <delinquents/combined/index.html>`__ — leader: The Bowl-tzmann Distribution (9)
 
 - `2026-27 Family Bowl Pool <family/index.html>`__
 
   - `Bowls <family/bowls/index.html>`__ — leader: Claw, Mohawk, Stripe, Vibe Picked (7)
 
-  - `CFP <family/cfp/index.html>`__
+  - `CFP <family/cfp/index.html>`__ — leader: #NonnaBear, Arch Support, Baby Got Bowl Picks, Battle of the Bots, Dave’s closing ceremony, ForAunt, GlamKam, kylodog, Sascha Picks Dogs, Shot in the Dark, Stripe, Vibe Picked (2)
 
-  - `Combined <family/combined/index.html>`__ — leader: Claw, Mohawk, Stripe, Vibe Picked (7)
+  - `Combined <family/combined/index.html>`__ — leader: Stripe, Vibe Picked (9)
 

@@ -1,8 +1,8 @@
 **2026-27 Delinquents Bowl Pool: Combined**
 
-| *Last updated:  2026-12-18 17:25:17*
-| *Last bowl scored:  Union Home Mortgage Gasparilla Bowl (Alabama vs. Cincinnati)*
-| *Games scored:  5 of 47*
+| *Last updated:  2026-12-18 22:53:28*
+| *Last bowl scored:  CFP First Round (at BYU) (BYU vs. Indiana)*
+| *Games scored:  6 of 47*
 | *Prize:  $105 (50% of the $210 pot)*
 
 - `Rankings <rankings.html>`_ (`csv <rankings.csv>`__) — tap a name to see that entry's picks

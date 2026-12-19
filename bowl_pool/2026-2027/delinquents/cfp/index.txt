@@ -1,8 +1,8 @@
 **2026-27 Delinquents Bowl Pool: CFP**
 
-| *Last updated:  2026-12-18 17:25:16*
-| *Last bowl scored:  none yet*
-| *Games scored:  0 of 11*
+| *Last updated:  2026-12-18 22:53:27*
+| *Last bowl scored:  CFP First Round (at BYU) (BYU vs. Indiana)*
+| *Games scored:  1 of 11*
 | *Prize:  $52.50 (25% of the $210 pot)*
 
 - `Rankings <rankings.html>`_ (`csv <rankings.csv>`__) — tap a name to see that entry's picks
