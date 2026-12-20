@@ -1,8 +1,8 @@
 **2026-27 Family Bowl Pool: Combined**
 
-| *Last updated:  2026-12-19 21:53:43*
-| *Last bowl scored:  CFP First Round (at Texas) (Texas vs. Boise State)*
-| *Games scored:  8 of 47*
+| *Last updated:  2026-12-19 23:44:55*
+| *Last bowl scored:  CFP First Round (at Miami) (Miami vs. Texas Tech)*
+| *Games scored:  9 of 47*
 
 - `Rankings <rankings.html>`_ (`csv <rankings.csv>`__) — tap a name to see that entry's picks
 - `Results <results.html>`_ (`csv <results.csv>`__)

@@ -1,34 +1,34 @@
-| *Last updated:  2026-12-19 21:53:43*
-| *Last bowl scored:  CFP First Round (at Texas) (Texas vs. Boise State)*
+| *Last updated:  2026-12-19 23:44:54*
+| *Last bowl scored:  CFP First Round (at Miami) (Miami vs. Texas Tech)*
 
 .. csv-table::
    :header: "#", "Entry", "Pts", "Max", "TB"
    :class: rankings
 
-   "1", "`Stripe <entrants/stripe.html>`__", "11", "86.25", "40"
-   "1", "`Vibe Picked <entrants/vibe-picked.html>`__", "11", "85.75", "48"
-   "3", "`Arch Support <entrants/arch-support.html>`__", "10", "85.75", "49"
-   "3", "`Mama longhorn <entrants/mama-longhorn.html>`__", "10", "90", "71"
-   "3", "`The Midnight Muncher <entrants/the-midnight-muncher.html>`__", "10", "86.5", "43"
-   "6", "`#NonnaBear <entrants/nonnabear.html>`__", "9", "86.75", "49"
-   "6", "`Baby Got Bowl Picks <entrants/baby-got-bowl-picks.html>`__", "9", "97.25", "59"
-   "6", "`Claw <entrants/claw.html>`__", "9", "84.5", "38"
-   "6", "`Dave’s closing ceremony <entrants/dave-s-closing-ceremony.html>`__", "9", "92.75", "65"
-   "6", "`ForAunt <entrants/foraunt.html>`__", "9", "85", "49"
-   "6", "`Mohawk <entrants/mohawk.html>`__", "9", "84.5", "38"
-   "12", "`Battle of the Bots <entrants/battle-of-the-bots.html>`__", "8", "88.25", "45"
-   "12", "`D-bo <entrants/d-bo.html>`__", "8", "80", "41"
-   "12", "`GlamKam <entrants/glamkam.html>`__", "8", "80.25", "52"
-   "12", "`I like them French fried potaters <entrants/i-like-them-french-fried-potaters.html>`__", "8", "85.75", "55"
-   "12", "`ooragub <entrants/ooragub.html>`__", "8", "87.5", "54"
-   "17", "`AI Have a Feeling <entrants/ai-have-a-feeling.html>`__", "7", "84.75", "52"
-   "17", "`Anyone but georgia <entrants/anyone-but-georgia.html>`__", "7", "85.25", "51"
-   "19", "`New Dad #1 <entrants/new-dad-1.html>`__", "6", "82.75", "56"
-   "19", "`Shot in the Dark <entrants/shot-in-the-dark.html>`__", "6", "81.5", "64"
-   "21", "`Sascha Picks Dogs <entrants/sascha-picks-dogs.html>`__", "5", "85.75", "60"
-   "22", "`kylodog <entrants/kylodog.html>`__", "4", "94.75", "54"
-   "22", "`Mama Dawg <entrants/mama-dawg.html>`__", "4", "80", "41"
-   "22", "`Thingo-ba-dingo <entrants/thingo-ba-dingo.html>`__", "4", "82.25", "51"
+   "1", "`Stripe <entrants/stripe.html>`__", "13", "86.25", "40"
+   "1", "`Vibe Picked <entrants/vibe-picked.html>`__", "13", "85.75", "48"
+   "3", "`Arch Support <entrants/arch-support.html>`__", "12", "85.75", "49"
+   "3", "`Mama longhorn <entrants/mama-longhorn.html>`__", "12", "90", "71"
+   "3", "`The Midnight Muncher <entrants/the-midnight-muncher.html>`__", "12", "86.5", "43"
+   "6", "`Baby Got Bowl Picks <entrants/baby-got-bowl-picks.html>`__", "11", "97.25", "59"
+   "6", "`Claw <entrants/claw.html>`__", "11", "84.5", "38"
+   "6", "`ForAunt <entrants/foraunt.html>`__", "11", "85", "49"
+   "6", "`Mohawk <entrants/mohawk.html>`__", "11", "84.5", "38"
+   "10", "`Battle of the Bots <entrants/battle-of-the-bots.html>`__", "10", "88.25", "45"
+   "10", "`D-bo <entrants/d-bo.html>`__", "10", "80", "41"
+   "10", "`I like them French fried potaters <entrants/i-like-them-french-fried-potaters.html>`__", "10", "85.75", "55"
+   "10", "`ooragub <entrants/ooragub.html>`__", "10", "87.5", "54"
+   "14", "`#NonnaBear <entrants/nonnabear.html>`__", "9", "83.75", "49"
+   "14", "`Anyone but georgia <entrants/anyone-but-georgia.html>`__", "9", "85.25", "51"
+   "14", "`Dave’s closing ceremony <entrants/dave-s-closing-ceremony.html>`__", "9", "82.75", "65"
+   "17", "`GlamKam <entrants/glamkam.html>`__", "8", "77.25", "52"
+   "17", "`New Dad #1 <entrants/new-dad-1.html>`__", "8", "82.75", "56"
+   "19", "`AI Have a Feeling <entrants/ai-have-a-feeling.html>`__", "7", "81.75", "52"
+   "20", "`kylodog <entrants/kylodog.html>`__", "6", "94.75", "54"
+   "20", "`Mama Dawg <entrants/mama-dawg.html>`__", "6", "80", "41"
+   "20", "`Shot in the Dark <entrants/shot-in-the-dark.html>`__", "6", "75.5", "64"
+   "23", "`Sascha Picks Dogs <entrants/sascha-picks-dogs.html>`__", "5", "75.75", "60"
+   "24", "`Thingo-ba-dingo <entrants/thingo-ba-dingo.html>`__", "4", "76.25", "51"
 
 *Max* is the most points an entry can still finish with.
 

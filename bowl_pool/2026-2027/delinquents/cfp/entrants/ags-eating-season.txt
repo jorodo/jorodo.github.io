@@ -1,6 +1,6 @@
 **Ags Eating Season**
 
-| Rank 11 of 21 · 2 pts · max 34
+| Rank 11 of 21 · 4 pts · max 34
 | `All rankings <../rankings.html>`__
 
 .. csv-table::
@@ -10,8 +10,8 @@
    "6", "CFP First Round (at BYU) (BYU −1.5 vs. Indiana)", "Indiana", "✗"
    "7", "CFP First Round (at Tennessee) (Tennessee −4 vs. Iowa)", "Tennessee", "✗"
    "8", "CFP First Round (at Texas) (Texas −20.5 vs. Boise State)", "Texas", "✓ 2"
-   "9", "CFP First Round (at Miami) (Miami −7 vs. Texas Tech)", "Miami", ""
-   "33", "CFP Quarterfinal (Fiesta) (Utah vs. Miami/Texas Tech)", "Miami", ""
+   "9", "CFP First Round (at Miami) (Miami −7 vs. Texas Tech)", "Miami", "✓ 2"
+   "33", "CFP Quarterfinal (Fiesta) (Utah vs. Miami)", "Miami", ""
    "38", "CFP Quarterfinal (Cotton) (Notre Dame vs. Iowa)", "Notre Dame", ""
    "39", "CFP Quarterfinal (Peach) (Georgia vs. BYU)", "Georgia", ""
    "40", "CFP Quarterfinal (Rose) (Wake Forest vs. Texas)", "Texas", ""

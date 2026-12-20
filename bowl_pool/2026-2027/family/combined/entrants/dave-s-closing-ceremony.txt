@@ -1,6 +1,6 @@
 **Dave’s closing ceremony**
 
-| Rank 6 of 24 · 9 pts · max 92.75
+| Rank 14 of 24 · 9 pts · max 82.75
 | `All rankings <../rankings.html>`__
 
 .. csv-table::
@@ -15,7 +15,7 @@
    "6", "CFP First Round (at BYU) (BYU −1.5 vs. Indiana)", "BYU", "✓ 2"
    "7", "CFP First Round (at Tennessee) (Tennessee −4 vs. Iowa)", "Tennessee", "✗"
    "8", "CFP First Round (at Texas) (Texas −20.5 vs. Boise State)", "Texas", "✓ 2"
-   "9", "CFP First Round (at Miami) (Miami −7 vs. Texas Tech)", "Texas Tech", ""
+   "9", "CFP First Round (at Miami) (Miami −7 vs. Texas Tech)", "Texas Tech", "✗"
    "10", "Myrtle Beach Bowl (App State −3 vs. Middle Tennessee)", "App State", ""
    "11", "Famous Idaho Potato Bowl (Texas State −12.5 vs. Western Michigan)", "Texas State", ""
    "12", "Sanders Grossman Law Puerto Rico Bowl (Delaware −3 vs. Miami (OH))", "Miami (OH)", ""
@@ -39,7 +39,7 @@
    "30", "Valero Alamo Bowl (Oregon −4 vs. Houston)", "Houston", ""
    "31", "TaxSlayer Gator Bowl (Auburn −7.5 vs. Louisville)", "Auburn", ""
    "32", "Liberty Mutual Music City Bowl (Kentucky −3 vs. Penn State)", "Kentucky", ""
-   "33", "CFP Quarterfinal (Fiesta) (Utah vs. Miami/Texas Tech)", "Texas Tech", ""
+   "33", "CFP Quarterfinal (Fiesta) (Utah vs. Miami)", "Texas Tech", "out"
    "34", "ReliaQuest Bowl (Florida −3 vs. Nebraska)", "Nebraska", ""
    "35", "Old El Paso Sun Bowl (UCLA −4.5 vs. SMU)", "UCLA", ""
    "36", "Las Vegas Bowl (Ole Miss −1.5 vs. USC)", "Ole Miss", ""
@@ -52,7 +52,7 @@
    "43", "Snoop Dogg Arizona Bowl (North Dakota State −10.5 vs. Ohio)", "Ohio", ""
    "44", "AutoZone Liberty Bowl (LSU −6.5 vs. Iowa State)", "LSU ★", ""
    "45", "CFP Semifinal (Peach/Rose winners) (Peach winner vs. Rose winner)", "Georgia", ""
-   "46", "CFP Semifinal (Fiesta/Cotton winners) (Fiesta winner vs. Cotton winner)", "Texas Tech", ""
+   "46", "CFP Semifinal (Fiesta/Cotton winners) (Fiesta winner vs. Cotton winner)", "Texas Tech", "out"
    "47", "CFP National Championship (Peach/Rose winner vs. Fiesta/Cotton winner)", "Georgia", ""
    "B1", "How many of the 36 non-playoff bowls will the underdog win?", "12 or fewer", ""
    "B2", "How many of the 4 CFP first-round games will the road team win?", "2", ""

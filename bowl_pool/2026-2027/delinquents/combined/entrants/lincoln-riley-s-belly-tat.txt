@@ -1,6 +1,6 @@
 **Lincoln Riley's Belly Tat**
 
-| Rank 17 of 21 · 5 pts · max 85.25
+| Rank 17 of 21 · 7 pts · max 85.25
 | `All rankings <../rankings.html>`__
 
 .. csv-table::
@@ -15,7 +15,7 @@
    "6", "CFP First Round (at BYU) (BYU −1.5 vs. Indiana)", "Indiana", "✗"
    "7", "CFP First Round (at Tennessee) (Tennessee −4 vs. Iowa)", "Tennessee", "✗"
    "8", "CFP First Round (at Texas) (Texas −20.5 vs. Boise State)", "Texas", "✓ 2"
-   "9", "CFP First Round (at Miami) (Miami −7 vs. Texas Tech)", "Miami", ""
+   "9", "CFP First Round (at Miami) (Miami −7 vs. Texas Tech)", "Miami", "✓ 2"
    "10", "Myrtle Beach Bowl (App State −3 vs. Middle Tennessee)", "App State", ""
    "11", "Famous Idaho Potato Bowl (Texas State −12.5 vs. Western Michigan)", "Texas State ★", ""
    "12", "Sanders Grossman Law Puerto Rico Bowl (Delaware −3 vs. Miami (OH))", "Miami (OH)", ""
@@ -39,7 +39,7 @@
    "30", "Valero Alamo Bowl (Oregon −4 vs. Houston)", "Oregon", ""
    "31", "TaxSlayer Gator Bowl (Auburn −7.5 vs. Louisville)", "Auburn", ""
    "32", "Liberty Mutual Music City Bowl (Kentucky −3 vs. Penn State)", "Penn State", ""
-   "33", "CFP Quarterfinal (Fiesta) (Utah vs. Miami/Texas Tech)", "Miami", ""
+   "33", "CFP Quarterfinal (Fiesta) (Utah vs. Miami)", "Miami", ""
    "34", "ReliaQuest Bowl (Florida −3 vs. Nebraska)", "Florida", ""
    "35", "Old El Paso Sun Bowl (UCLA −4.5 vs. SMU)", "UCLA", ""
    "36", "Las Vegas Bowl (Ole Miss −1.5 vs. USC)", "USC", ""
