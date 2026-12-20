@@ -1,6 +1,6 @@
 **Inconceivable!**
 
-| Rank 7 of 21 · 0 pts · max 36
+| Rank 11 of 21 · 2 pts · max 34
 | `All rankings <../rankings.html>`__
 
 .. csv-table::
@@ -8,13 +8,13 @@
    :class: entrant
 
    "6", "CFP First Round (at BYU) (BYU −1.5 vs. Indiana)", "Indiana", "✗"
-   "7", "CFP First Round (at Tennessee) (Tennessee −4 vs. Iowa)", "Tennessee", ""
-   "8", "CFP First Round (at Texas) (Texas −20.5 vs. Boise State)", "Texas", ""
+   "7", "CFP First Round (at Tennessee) (Tennessee −4 vs. Iowa)", "Tennessee", "✗"
+   "8", "CFP First Round (at Texas) (Texas −20.5 vs. Boise State)", "Texas", "✓ 2"
    "9", "CFP First Round (at Miami) (Miami −7 vs. Texas Tech)", "Miami", ""
    "33", "CFP Quarterfinal (Fiesta) (Utah vs. Miami/Texas Tech)", "Miami", ""
-   "38", "CFP Quarterfinal (Cotton) (Notre Dame vs. Tennessee/Iowa)", "Notre Dame", ""
+   "38", "CFP Quarterfinal (Cotton) (Notre Dame vs. Iowa)", "Notre Dame", ""
    "39", "CFP Quarterfinal (Peach) (Georgia vs. BYU)", "Georgia", ""
-   "40", "CFP Quarterfinal (Rose) (Wake Forest vs. Texas/Boise State)", "Texas", ""
+   "40", "CFP Quarterfinal (Rose) (Wake Forest vs. Texas)", "Texas", ""
    "45", "CFP Semifinal (Peach/Rose winners) (Peach winner vs. Rose winner)", "Texas", ""
    "46", "CFP Semifinal (Fiesta/Cotton winners) (Fiesta winner vs. Cotton winner)", "Notre Dame", ""
    "47", "CFP National Championship (Peach/Rose winner vs. Fiesta/Cotton winner)", "Texas", ""

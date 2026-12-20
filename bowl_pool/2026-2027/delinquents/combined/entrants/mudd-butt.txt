@@ -1,6 +1,6 @@
 **Mudd Butt**
 
-| Rank 12 of 21 · 4 pts · max 85.25
+| Rank 14 of 21 · 6 pts · max 83.25
 | `All rankings <../rankings.html>`__
 
 .. csv-table::
@@ -13,8 +13,8 @@
    "4", "CURE Auto Insurance Boca Raton Bowl (UConn −3 vs. Florida Atlantic)", "UConn", "✓ 1"
    "5", "Union Home Mortgage Gasparilla Bowl (Alabama −13.5 vs. Cincinnati)", "Alabama", "✓ 1"
    "6", "CFP First Round (at BYU) (BYU −1.5 vs. Indiana)", "Indiana", "✗"
-   "7", "CFP First Round (at Tennessee) (Tennessee −4 vs. Iowa)", "Tennessee", ""
-   "8", "CFP First Round (at Texas) (Texas −20.5 vs. Boise State)", "Texas", ""
+   "7", "CFP First Round (at Tennessee) (Tennessee −4 vs. Iowa)", "Tennessee", "✗"
+   "8", "CFP First Round (at Texas) (Texas −20.5 vs. Boise State)", "Texas", "✓ 2"
    "9", "CFP First Round (at Miami) (Miami −7 vs. Texas Tech)", "Miami", ""
    "10", "Myrtle Beach Bowl (App State −3 vs. Middle Tennessee)", "App State", ""
    "11", "Famous Idaho Potato Bowl (Texas State −12.5 vs. Western Michigan)", "Texas State", ""
@@ -44,9 +44,9 @@
    "35", "Old El Paso Sun Bowl (UCLA −4.5 vs. SMU)", "UCLA", ""
    "36", "Las Vegas Bowl (Ole Miss −1.5 vs. USC)", "USC", ""
    "37", "Kinder's Texas Bowl (Missouri −3.5 vs. Baylor)", "Missouri", ""
-   "38", "CFP Quarterfinal (Cotton) (Notre Dame vs. Tennessee/Iowa)", "Notre Dame", ""
+   "38", "CFP Quarterfinal (Cotton) (Notre Dame vs. Iowa)", "Notre Dame", ""
    "39", "CFP Quarterfinal (Peach) (Georgia vs. BYU)", "Georgia", ""
-   "40", "CFP Quarterfinal (Rose) (Wake Forest vs. Texas/Boise State)", "Texas", ""
+   "40", "CFP Quarterfinal (Rose) (Wake Forest vs. Texas)", "Texas", ""
    "41", "Ethos Citrus Bowl (Oklahoma −4 vs. Wisconsin)", "Oklahoma", ""
    "42", "SERVPRO First Responder Bowl (Louisiana Tech −1.5 vs. Memphis)", "Louisiana Tech", ""
    "43", "Snoop Dogg Arizona Bowl (North Dakota State −10.5 vs. Ohio)", "North Dakota State", ""
