@@ -1,6 +1,6 @@
 **I like them French fried potaters**
 
-| Rank 5 of 24 · 6 pts · max 51.75
+| Rank 6 of 24 · 8 pts · max 51.75
 | `All rankings <../rankings.html>`__
 
 .. csv-table::
@@ -12,8 +12,8 @@
    "3", "TransPerfect San Juan Bowl (Fresno State −5.5 vs. South Alabama)", "Fresno State", "✓ 1"
    "4", "CURE Auto Insurance Boca Raton Bowl (UConn −3 vs. Florida Atlantic)", "UConn", "✓ 1"
    "5", "Union Home Mortgage Gasparilla Bowl (Alabama −13.5 vs. Cincinnati)", "Alabama ★", "✓ 2"
-   "10", "Myrtle Beach Bowl (App State −3 vs. Middle Tennessee)", "App State", ""
-   "11", "Famous Idaho Potato Bowl (Texas State −12.5 vs. Western Michigan)", "Texas State", ""
+   "10", "Myrtle Beach Bowl (App State −3 vs. Middle Tennessee)", "App State", "✓ 1"
+   "11", "Famous Idaho Potato Bowl (Texas State −12.5 vs. Western Michigan)", "Texas State", "✓ 1"
    "12", "Sanders Grossman Law Puerto Rico Bowl (Delaware −3 vs. Miami (OH))", "Miami (OH)", ""
    "13", "StaffDNA Cure Bowl (Georgia Southern −7.5 vs. Toledo)", "Georgia Southern", ""
    "14", "Radiance Technologies Independence Bowl (Washington −5.5 vs. Arizona State)", "Washington", ""

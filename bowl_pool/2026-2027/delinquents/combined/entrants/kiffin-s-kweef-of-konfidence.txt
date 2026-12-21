@@ -1,6 +1,6 @@
 **Kiffin's Kweef of Konfidence**
 
-| Rank 7 of 21 · 10 pts · max 84.75
+| Rank 5 of 21 · 12 pts · max 84.75
 | `All rankings <../rankings.html>`__
 
 .. csv-table::
@@ -16,8 +16,8 @@
    "7", "CFP First Round (at Tennessee) (Tennessee −4 vs. Iowa)", "Tennessee", "✗"
    "8", "CFP First Round (at Texas) (Texas −20.5 vs. Boise State)", "Texas", "✓ 2"
    "9", "CFP First Round (at Miami) (Miami −7 vs. Texas Tech)", "Miami", "✓ 2"
-   "10", "Myrtle Beach Bowl (App State −3 vs. Middle Tennessee)", "App State", ""
-   "11", "Famous Idaho Potato Bowl (Texas State −12.5 vs. Western Michigan)", "Texas State", ""
+   "10", "Myrtle Beach Bowl (App State −3 vs. Middle Tennessee)", "App State", "✓ 1"
+   "11", "Famous Idaho Potato Bowl (Texas State −12.5 vs. Western Michigan)", "Texas State", "✓ 1"
    "12", "Sanders Grossman Law Puerto Rico Bowl (Delaware −3 vs. Miami (OH))", "Miami (OH)", ""
    "13", "StaffDNA Cure Bowl (Georgia Southern −7.5 vs. Toledo)", "Georgia Southern", ""
    "14", "Radiance Technologies Independence Bowl (Washington −5.5 vs. Arizona State)", "Washington", ""
