@@ -1,4 +1,4 @@
-| *Last updated:  2026-12-21 17:13:09*
+| *Last updated:  2026-12-22 20:49:39*
 | *Last bowl scored:  CFP First Round (at Miami) (Miami vs. Texas Tech)*
 | *Prize:  $52.50 (25% of the $210 pot, 21 entries × $10)*
 
@@ -6,27 +6,27 @@
    :header: "#", "Entry", "Pts", "Max", "TB", "Prize"
    :class: rankings
 
-   "1", "`Boilermaker Undertaker <entrants/boilermaker-undertaker.html>`__", "9", "39", "48", "$26.25"
-   "1", "`The Bowl-tzmann Distribution <entrants/the-bowl-tzmann-distribution.html>`__", "9", "39", "47", "$26.25"
-   "3", "`Running through the Okra Patch <entrants/running-through-the-okra-patch.html>`__", "7", "37", "45", ""
-   "3", "`Unprotected Sacks <entrants/unprotected-sacks.html>`__", "7", "37", "65", ""
-   "5", "`Arch Enemas <entrants/arch-enemas.html>`__", "6", "36", "49", ""
-   "5", "`Bowl Movement <entrants/bowl-movement.html>`__", "6", "36", "48", ""
-   "5", "`Double T <entrants/double-t.html>`__", "6", "36", "55", ""
-   "5", "`Fourth & Long Shots <entrants/fourth-long-shots.html>`__", "6", "36", "42", ""
-   "9", "`Darth Spiers <entrants/darth-spiers.html>`__", "5", "35", "42", ""
-   "9", "`Micturate & Celebrate <entrants/micturate-celebrate.html>`__", "5", "32", "56", ""
-   "11", "`501c-3 and the Write Offs <entrants/501c-3-and-the-write-offs.html>`__", "4", "31", "38", ""
-   "11", "`Ags Eating Season <entrants/ags-eating-season.html>`__", "4", "34", "37", ""
-   "11", "`Inconceivable! <entrants/inconceivable.html>`__", "4", "34", "40", ""
-   "11", "`Joey Freshwater Fertility Clinic <entrants/joey-freshwater-fertility-clinic.html>`__", "4", "28", "60", ""
-   "11", "`Kiffin's Kweef of Konfidence <entrants/kiffin-s-kweef-of-konfidence.html>`__", "4", "34", "55", ""
-   "11", "`Lincoln Riley's Belly Tat <entrants/lincoln-riley-s-belly-tat.html>`__", "4", "34", "50", ""
-   "11", "`Mudd Butt <entrants/mudd-butt.html>`__", "4", "34", "48", ""
-   "11", "`My name is Inigo <entrants/my-name-is-inigo.html>`__", "4", "15", "42", ""
-   "11", "`Punt Intended <entrants/punt-intended.html>`__", "4", "31", "42", ""
-   "11", "`The Italian Stallion <entrants/the-italian-stallion.html>`__", "4", "34", "69", ""
-   "11", "`The Ultimate Warrior <entrants/the-ultimate-warrior.html>`__", "4", "34", "45", ""
+   "1", "`Boilermaker Undertaker <entrants/boilermaker-undertaker.html>`__", "11", "39", "48", "$26.25"
+   "1", "`The Bowl-tzmann Distribution <entrants/the-bowl-tzmann-distribution.html>`__", "11", "39", "47", "$26.25"
+   "3", "`Running through the Okra Patch <entrants/running-through-the-okra-patch.html>`__", "9", "37", "45", ""
+   "4", "`Arch Enemas <entrants/arch-enemas.html>`__", "8", "36", "49", ""
+   "5", "`Double T <entrants/double-t.html>`__", "7", "35", "55", ""
+   "5", "`Unprotected Sacks <entrants/unprotected-sacks.html>`__", "7", "35", "65", ""
+   "7", "`Bowl Movement <entrants/bowl-movement.html>`__", "6", "34", "48", ""
+   "7", "`Fourth & Long Shots <entrants/fourth-long-shots.html>`__", "6", "34", "42", ""
+   "7", "`Joey Freshwater Fertility Clinic <entrants/joey-freshwater-fertility-clinic.html>`__", "6", "28", "60", ""
+   "7", "`Micturate & Celebrate <entrants/micturate-celebrate.html>`__", "6", "31", "56", ""
+   "7", "`Mudd Butt <entrants/mudd-butt.html>`__", "6", "34", "48", ""
+   "12", "`501c-3 and the Write Offs <entrants/501c-3-and-the-write-offs.html>`__", "5", "30", "38", ""
+   "12", "`Darth Spiers <entrants/darth-spiers.html>`__", "5", "33", "42", ""
+   "12", "`Inconceivable! <entrants/inconceivable.html>`__", "5", "33", "40", ""
+   "12", "`Kiffin's Kweef of Konfidence <entrants/kiffin-s-kweef-of-konfidence.html>`__", "5", "33", "55", ""
+   "12", "`Lincoln Riley's Belly Tat <entrants/lincoln-riley-s-belly-tat.html>`__", "5", "33", "50", ""
+   "12", "`My name is Inigo <entrants/my-name-is-inigo.html>`__", "5", "14", "42", ""
+   "12", "`The Italian Stallion <entrants/the-italian-stallion.html>`__", "5", "33", "69", ""
+   "19", "`Ags Eating Season <entrants/ags-eating-season.html>`__", "4", "32", "37", ""
+   "19", "`Punt Intended <entrants/punt-intended.html>`__", "4", "29", "42", ""
+   "19", "`The Ultimate Warrior <entrants/the-ultimate-warrior.html>`__", "4", "32", "45", ""
 
 *Max* is the most points an entry can still finish with.
 

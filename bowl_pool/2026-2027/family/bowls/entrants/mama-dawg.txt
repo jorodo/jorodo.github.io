@@ -1,6 +1,6 @@
 **Mama Dawg**
 
-| Rank 16 of 24 · 5 pts · max 49
+| Rank 14 of 24 · 7.25 pts · max 49
 | `All rankings <../rankings.html>`__
 
 .. csv-table::
@@ -14,8 +14,8 @@
    "5", "Union Home Mortgage Gasparilla Bowl (Alabama −13.5 vs. Cincinnati)", "Cincinnati", "✗"
    "10", "Myrtle Beach Bowl (App State −3 vs. Middle Tennessee)", "App State ★", "✓ 2"
    "11", "Famous Idaho Potato Bowl (Texas State −12.5 vs. Western Michigan)", "Texas State", "✓ 1"
-   "12", "Sanders Grossman Law Puerto Rico Bowl (Delaware −3 vs. Miami (OH))", "Miami (OH)", ""
-   "13", "StaffDNA Cure Bowl (Georgia Southern −7.5 vs. Toledo)", "Georgia Southern", ""
+   "12", "Sanders Grossman Law Puerto Rico Bowl (Delaware −3 vs. Miami (OH))", "Miami (OH)", "✓ 1.25"
+   "13", "StaffDNA Cure Bowl (Georgia Southern −7.5 vs. Toledo)", "Georgia Southern", "✓ 1"
    "14", "Radiance Technologies Independence Bowl (Washington −5.5 vs. Arizona State)", "Washington", ""
    "15", "AWM New Orleans Bowl (Louisiana −2.5 vs. Jacksonville State)", "Louisiana", ""
    "16", "Lockheed Martin Armed Forces Bowl (Air Force −7.5 vs. UTSA)", "Air Force", ""

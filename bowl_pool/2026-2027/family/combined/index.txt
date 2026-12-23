@@ -1,8 +1,8 @@
 **2026-27 Family Bowl Pool: Combined**
 
-| *Last updated:  2026-12-21 17:13:13*
-| *Last bowl scored:  Famous Idaho Potato Bowl (Texas State vs. Western Michigan)*
-| *Games scored:  11 of 47*
+| *Last updated:  2026-12-22 20:49:43*
+| *Last bowl scored:  StaffDNA Cure Bowl (Georgia Southern vs. Toledo)*
+| *Games scored:  13 of 47*
 
 - `Rankings <rankings.html>`_ (`csv <rankings.csv>`__) — tap a name to see that entry's picks
 - `Results <results.html>`_ (`csv <results.csv>`__)
