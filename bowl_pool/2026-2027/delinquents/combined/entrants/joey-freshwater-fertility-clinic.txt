@@ -1,6 +1,6 @@
 **Joey Freshwater Fertility Clinic**
 
-| Rank 8 of 21 · 14.25 pts · max 80.5
+| Rank 9 of 21 · 14.25 pts · max 79
 | `All rankings <../rankings.html>`__
 
 .. csv-table::
@@ -20,7 +20,7 @@
    "11", "Famous Idaho Potato Bowl (Texas State −12.5 vs. Western Michigan)", "Texas State", "✓ 1"
    "12", "Sanders Grossman Law Puerto Rico Bowl (Delaware −3 vs. Miami (OH))", "Miami (OH)", "✓ 1.25"
    "13", "StaffDNA Cure Bowl (Georgia Southern −7.5 vs. Toledo)", "Toledo", "✗"
-   "14", "Radiance Technologies Independence Bowl (Washington −5.5 vs. Arizona State)", "Arizona State", ""
+   "14", "Radiance Technologies Independence Bowl (Washington −5.5 vs. Arizona State)", "Arizona State", "✗"
    "15", "AWM New Orleans Bowl (Louisiana −2.5 vs. Jacksonville State)", "Louisiana ★", ""
    "16", "Lockheed Martin Armed Forces Bowl (Air Force −7.5 vs. UTSA)", "Air Force", ""
    "17", "San Diego County Credit Union Poinsettia Bowl (Oregon State −2.5 vs. Stanford)", "Stanford", ""
