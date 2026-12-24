@@ -1,8 +1,8 @@
 **2026-27 Family Bowl Pool: Bowls**
 
-| *Last updated:  2026-12-22 23:38:03*
-| *Last bowl scored:  Radiance Technologies Independence Bowl (Washington vs. Arizona State)*
-| *Games scored:  10 of 36*
+| *Last updated:  2026-12-24 00:46:01*
+| *Last bowl scored:  Frisco Bowl (Liberty vs. New Mexico)*
+| *Games scored:  14 of 36*
 
 - `Rankings <rankings.html>`_ (`csv <rankings.csv>`__) — tap a name to see that entry's picks
 - `Results <results.html>`_ (`csv <results.csv>`__)

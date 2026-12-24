@@ -1,6 +1,6 @@
 **Fourth & Long Shots**
 
-| Rank 21 of 21 · 2.25 pts · max 55.5
+| Rank 21 of 21 · 4.75 pts · max 52.25
 | `All rankings <../rankings.html>`__
 
 .. csv-table::
@@ -17,10 +17,10 @@
    "12", "Sanders Grossman Law Puerto Rico Bowl (Delaware −3 vs. Miami (OH))", "Miami (OH)", "✓ 1.25"
    "13", "StaffDNA Cure Bowl (Georgia Southern −7.5 vs. Toledo)", "Toledo", "✗"
    "14", "Radiance Technologies Independence Bowl (Washington −5.5 vs. Arizona State)", "Washington", "✓ 1"
-   "15", "AWM New Orleans Bowl (Louisiana −2.5 vs. Jacksonville State)", "Jacksonville State", ""
-   "16", "Lockheed Martin Armed Forces Bowl (Air Force −7.5 vs. UTSA)", "UTSA", ""
-   "17", "San Diego County Credit Union Poinsettia Bowl (Oregon State −2.5 vs. Stanford)", "Stanford", ""
-   "18", "Frisco Bowl (Liberty −3 vs. New Mexico)", "New Mexico", ""
+   "15", "AWM New Orleans Bowl (Louisiana −2.5 vs. Jacksonville State)", "Jacksonville State", "✗"
+   "16", "Lockheed Martin Armed Forces Bowl (Air Force −7.5 vs. UTSA)", "UTSA", "✗"
+   "17", "San Diego County Credit Union Poinsettia Bowl (Oregon State −2.5 vs. Stanford)", "Stanford", "✓ 1.25"
+   "18", "Frisco Bowl (Liberty −3 vs. New Mexico)", "New Mexico", "✓ 1.25"
    "19", "Isleta New Mexico Bowl (Wyoming −2.5 vs. Tulane)", "Tulane", ""
    "20", "Sheraton Hawaiʻi Bowl (UNLV −1.5 vs. San Diego State)", "San Diego State ★", ""
    "21", "Bad Boy Mowers Pinstripe Bowl (Northwestern −1.5 vs. Virginia)", "Virginia", ""

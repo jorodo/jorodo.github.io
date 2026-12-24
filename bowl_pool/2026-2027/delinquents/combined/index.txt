@@ -1,8 +1,8 @@
 **2026-27 Delinquents Bowl Pool: Combined**
 
-| *Last updated:  2026-12-22 23:38:02*
-| *Last bowl scored:  Radiance Technologies Independence Bowl (Washington vs. Arizona State)*
-| *Games scored:  14 of 47*
+| *Last updated:  2026-12-24 00:46:00*
+| *Last bowl scored:  Frisco Bowl (Liberty vs. New Mexico)*
+| *Games scored:  18 of 47*
 | *Prize:  $105 (50% of the $210 pot)*
 
 - `Rankings <rankings.html>`_ (`csv <rankings.csv>`__) — tap a name to see that entry's picks

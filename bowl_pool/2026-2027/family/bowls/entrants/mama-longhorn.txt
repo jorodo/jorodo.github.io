@@ -1,6 +1,6 @@
 **Mama longhorn**
 
-| Rank 7 of 24 · 10.25 pts · max 50.5
+| Rank 12 of 24 · 10.25 pts · max 45.25
 | `All rankings <../rankings.html>`__
 
 .. csv-table::
@@ -17,10 +17,10 @@
    "12", "Sanders Grossman Law Puerto Rico Bowl (Delaware −3 vs. Miami (OH))", "Miami (OH) ★", "✓ 2.25"
    "13", "StaffDNA Cure Bowl (Georgia Southern −7.5 vs. Toledo)", "Georgia Southern", "✓ 1"
    "14", "Radiance Technologies Independence Bowl (Washington −5.5 vs. Arizona State)", "Washington", "✓ 1"
-   "15", "AWM New Orleans Bowl (Louisiana −2.5 vs. Jacksonville State)", "Jacksonville State", ""
-   "16", "Lockheed Martin Armed Forces Bowl (Air Force −7.5 vs. UTSA)", "UTSA", ""
-   "17", "San Diego County Credit Union Poinsettia Bowl (Oregon State −2.5 vs. Stanford)", "Oregon State", ""
-   "18", "Frisco Bowl (Liberty −3 vs. New Mexico)", "Liberty", ""
+   "15", "AWM New Orleans Bowl (Louisiana −2.5 vs. Jacksonville State)", "Jacksonville State", "✗"
+   "16", "Lockheed Martin Armed Forces Bowl (Air Force −7.5 vs. UTSA)", "UTSA", "✗"
+   "17", "San Diego County Credit Union Poinsettia Bowl (Oregon State −2.5 vs. Stanford)", "Oregon State", "✗"
+   "18", "Frisco Bowl (Liberty −3 vs. New Mexico)", "Liberty", "✗"
    "19", "Isleta New Mexico Bowl (Wyoming −2.5 vs. Tulane)", "Tulane", ""
    "20", "Sheraton Hawaiʻi Bowl (UNLV −1.5 vs. San Diego State)", "UNLV", ""
    "21", "Bad Boy Mowers Pinstripe Bowl (Northwestern −1.5 vs. Virginia)", "Northwestern", ""
