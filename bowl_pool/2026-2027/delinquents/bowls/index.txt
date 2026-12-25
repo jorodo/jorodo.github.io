@@ -1,8 +1,8 @@
 **2026-27 Delinquents Bowl Pool: Bowls**
 
-| *Last updated:  2026-12-24 00:45:59*
-| *Last bowl scored:  Frisco Bowl (Liberty vs. New Mexico)*
-| *Games scored:  14 of 36*
+| *Last updated:  2026-12-25 10:47:30*
+| *Last bowl scored:  Sheraton Hawaiʻi Bowl (UNLV vs. San Diego State)*
+| *Games scored:  16 of 36*
 | *Prize:  $52.50 (25% of the $210 pot)*
 
 - `Rankings <rankings.html>`_ (`csv <rankings.csv>`__) — tap a name to see that entry's picks

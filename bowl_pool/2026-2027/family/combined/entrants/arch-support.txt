@@ -1,6 +1,6 @@
 **Arch Support**
 
-| Rank 2 of 24 · 20.25 pts · max 82.5
+| Rank 1 of 24 · 22.25 pts · max 82.5
 | `All rankings <../rankings.html>`__
 
 .. csv-table::
@@ -25,8 +25,8 @@
    "16", "Lockheed Martin Armed Forces Bowl (Air Force −7.5 vs. UTSA)", "Air Force", "✓ 1"
    "17", "San Diego County Credit Union Poinsettia Bowl (Oregon State −2.5 vs. Stanford)", "Stanford", "✓ 1.25"
    "18", "Frisco Bowl (Liberty −3 vs. New Mexico)", "Liberty", "✗"
-   "19", "Isleta New Mexico Bowl (Wyoming −2.5 vs. Tulane)", "Wyoming", ""
-   "20", "Sheraton Hawaiʻi Bowl (UNLV −1.5 vs. San Diego State)", "UNLV", ""
+   "19", "Isleta New Mexico Bowl (Wyoming −2.5 vs. Tulane)", "Wyoming", "✓ 1"
+   "20", "Sheraton Hawaiʻi Bowl (UNLV −1.5 vs. San Diego State)", "UNLV", "✓ 1"
    "21", "Bad Boy Mowers Pinstripe Bowl (Northwestern −1.5 vs. Virginia)", "Northwestern", ""
    "22", "Wasabi Fenway Bowl (James Madison −3 vs. Pittsburgh)", "James Madison", ""
    "23", "Duke's Mayo Bowl (North Carolina −6 vs. Illinois)", "North Carolina", ""

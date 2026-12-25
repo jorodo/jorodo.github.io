@@ -1,6 +1,6 @@
 **Fourth & Long Shots**
 
-| Rank 21 of 21 · 10.75 pts · max 86.25
+| Rank 21 of 21 · 10.75 pts · max 83
 | `All rankings <../rankings.html>`__
 
 .. csv-table::
@@ -25,8 +25,8 @@
    "16", "Lockheed Martin Armed Forces Bowl (Air Force −7.5 vs. UTSA)", "UTSA", "✗"
    "17", "San Diego County Credit Union Poinsettia Bowl (Oregon State −2.5 vs. Stanford)", "Stanford", "✓ 1.25"
    "18", "Frisco Bowl (Liberty −3 vs. New Mexico)", "New Mexico", "✓ 1.25"
-   "19", "Isleta New Mexico Bowl (Wyoming −2.5 vs. Tulane)", "Tulane", ""
-   "20", "Sheraton Hawaiʻi Bowl (UNLV −1.5 vs. San Diego State)", "San Diego State ★", ""
+   "19", "Isleta New Mexico Bowl (Wyoming −2.5 vs. Tulane)", "Tulane", "✗"
+   "20", "Sheraton Hawaiʻi Bowl (UNLV −1.5 vs. San Diego State)", "San Diego State ★", "✗"
    "21", "Bad Boy Mowers Pinstripe Bowl (Northwestern −1.5 vs. Virginia)", "Virginia", ""
    "22", "Wasabi Fenway Bowl (James Madison −3 vs. Pittsburgh)", "Pittsburgh", ""
    "23", "Duke's Mayo Bowl (North Carolina −6 vs. Illinois)", "Illinois", ""

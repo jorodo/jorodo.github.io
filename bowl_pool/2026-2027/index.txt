@@ -1,20 +1,20 @@
 **2026-27 Bowl Pool**
 
-| *Last updated:  2026-12-24 00:46:04*
+| *Last updated:  2026-12-25 10:47:35*
 
 - `2026-27 Delinquents Bowl Pool <delinquents/index.html>`__
 
-  - `Bowls <delinquents/bowls/index.html>`__ — leader: Mudd Butt (14.75)
+  - `Bowls <delinquents/bowls/index.html>`__ — leader: Mudd Butt (15.75)
 
   - `CFP <delinquents/cfp/index.html>`__ — leader: Boilermaker Undertaker, The Bowl-tzmann Distribution (11)
 
-  - `Combined <delinquents/combined/index.html>`__ — leader: Boilermaker Undertaker (23.25)
+  - `Combined <delinquents/combined/index.html>`__ — leader: Boilermaker Undertaker (25.25)
 
 - `2026-27 Family Bowl Pool <family/index.html>`__
 
-  - `Bowls <family/bowls/index.html>`__ — leader: Claw (15.5)
+  - `Bowls <family/bowls/index.html>`__ — leader: Claw (16.5)
 
   - `CFP <family/cfp/index.html>`__ — leader: Baby Got Bowl Picks (10)
 
-  - `Combined <family/combined/index.html>`__ — leader: Claw (20.5)
+  - `Combined <family/combined/index.html>`__ — leader: Arch Support (22.25)
 
