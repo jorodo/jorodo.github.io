@@ -1,6 +1,6 @@
 **Claw**
 
-| Rank 2 of 24 · 21.5 pts · max 81.5
+| Rank 2 of 24 · 23.5 pts · max 80.5
 | `All rankings <../rankings.html>`__
 
 .. csv-table::
@@ -27,9 +27,9 @@
    "18", "Frisco Bowl (Liberty −3 vs. New Mexico)", "Liberty", "✗"
    "19", "Isleta New Mexico Bowl (Wyoming −2.5 vs. Tulane)", "Wyoming", "✓ 1"
    "20", "Sheraton Hawaiʻi Bowl (UNLV −1.5 vs. San Diego State)", "San Diego State", "✗"
-   "21", "Bad Boy Mowers Pinstripe Bowl (Northwestern −1.5 vs. Virginia)", "Northwestern", ""
-   "22", "Wasabi Fenway Bowl (James Madison −3 vs. Pittsburgh)", "James Madison", ""
-   "23", "Duke's Mayo Bowl (North Carolina −6 vs. Illinois)", "North Carolina", ""
+   "21", "Bad Boy Mowers Pinstripe Bowl (Northwestern −1.5 vs. Virginia)", "Northwestern", "✓ 1"
+   "22", "Wasabi Fenway Bowl (James Madison −3 vs. Pittsburgh)", "James Madison", "✓ 1"
+   "23", "Duke's Mayo Bowl (North Carolina −6 vs. Illinois)", "North Carolina", "✗"
    "24", "68 Ventures Bowl (Marshall −2.5 vs. Central Michigan)", "Marshall", ""
    "25", "Cactus Bowl (UCF −3.5 vs. Minnesota)", "UCF", ""
    "26", "Freedom Mortgage Military Bowl (Virginia Tech −3.5 vs. Army)", "Virginia Tech", ""
