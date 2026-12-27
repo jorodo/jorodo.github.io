@@ -1,6 +1,6 @@
 **Double T**
 
-| Rank 19 of 21 · 10.75 pts · max 43.75
+| Rank 19 of 21 · 11.75 pts · max 42.5
 | `All rankings <../rankings.html>`__
 
 .. csv-table::
@@ -26,8 +26,8 @@
    "21", "Bad Boy Mowers Pinstripe Bowl (Northwestern −1.5 vs. Virginia)", "Virginia", "✗"
    "22", "Wasabi Fenway Bowl (James Madison −3 vs. Pittsburgh)", "Pittsburgh", "✗"
    "23", "Duke's Mayo Bowl (North Carolina −6 vs. Illinois)", "North Carolina", "✗"
-   "24", "68 Ventures Bowl (Marshall −2.5 vs. Central Michigan)", "Central Michigan", ""
-   "25", "Cactus Bowl (UCF −3.5 vs. Minnesota)", "UCF", ""
+   "24", "68 Ventures Bowl (Marshall −2.5 vs. Central Michigan)", "Central Michigan", "✗"
+   "25", "Cactus Bowl (UCF −3.5 vs. Minnesota)", "UCF", "✓ 1"
    "26", "Freedom Mortgage Military Bowl (Virginia Tech −3.5 vs. Army)", "Army", ""
    "27", "The Onion Holiday Bowl (Arizona −4.5 vs. Duke)", "Arizona", ""
    "28", "JLab Birmingham Bowl (South Carolina −11.5 vs. East Carolina)", "South Carolina", ""

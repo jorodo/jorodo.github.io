@@ -1,32 +1,32 @@
-| *Last updated:  2026-12-26 18:40:28*
-| *Last bowl scored:  Duke's Mayo Bowl (North Carolina vs. Illinois)*
+| *Last updated:  2026-12-27 10:34:42*
+| *Last bowl scored:  Cactus Bowl (UCF vs. Minnesota)*
 | *Prize:  $105 (50% of the $210 pot, 21 entries × $10)*
 
 .. csv-table::
    :header: "#", "Entry", "Pts", "Max", "TB", "Prize"
    :class: rankings
 
-   "1", "`Boilermaker Undertaker <entrants/boilermaker-undertaker.html>`__", "27.25", "84.25", "48", "$105"
-   "2", "`Running through the Okra Patch <entrants/running-through-the-okra-patch.html>`__", "25", "84.5", "45", ""
-   "2", "`The Bowl-tzmann Distribution <entrants/the-bowl-tzmann-distribution.html>`__", "25", "87.75", "47", ""
-   "4", "`Arch Enemas <entrants/arch-enemas.html>`__", "24.25", "81.5", "49", ""
-   "5", "`Joey Freshwater Fertility Clinic <entrants/joey-freshwater-fertility-clinic.html>`__", "23.25", "76.75", "60", ""
-   "6", "`Mudd Butt <entrants/mudd-butt.html>`__", "22.75", "80", "48", ""
-   "6", "`Unprotected Sacks <entrants/unprotected-sacks.html>`__", "22.75", "84", "65", ""
-   "8", "`Kiffin's Kweef of Konfidence <entrants/kiffin-s-kweef-of-konfidence.html>`__", "22.5", "80.75", "55", ""
-   "9", "`My name is Inigo <entrants/my-name-is-inigo.html>`__", "21.5", "59", "42", ""
-   "10", "`Bowl Movement <entrants/bowl-movement.html>`__", "21", "84.5", "48", ""
-   "11", "`Darth Spiers <entrants/darth-spiers.html>`__", "18.5", "75.75", "42", ""
-   "11", "`Lincoln Riley's Belly Tat <entrants/lincoln-riley-s-belly-tat.html>`__", "18.5", "75.75", "50", ""
-   "13", "`501c-3 and the Write Offs <entrants/501c-3-and-the-write-offs.html>`__", "18.25", "77.75", "38", ""
-   "14", "`Ags Eating Season <entrants/ags-eating-season.html>`__", "18", "77.75", "37", ""
-   "14", "`Inconceivable! <entrants/inconceivable.html>`__", "18", "74.5", "40", ""
-   "16", "`Double T <entrants/double-t.html>`__", "17.75", "78.75", "55", ""
-   "17", "`The Italian Stallion <entrants/the-italian-stallion.html>`__", "17.5", "83", "69", ""
-   "18", "`Micturate & Celebrate <entrants/micturate-celebrate.html>`__", "16.75", "74.75", "56", ""
-   "19", "`The Ultimate Warrior <entrants/the-ultimate-warrior.html>`__", "16.5", "81", "45", ""
-   "20", "`Punt Intended <entrants/punt-intended.html>`__", "16.25", "72", "42", ""
-   "21", "`Fourth & Long Shots <entrants/fourth-long-shots.html>`__", "12.25", "80.75", "42", ""
+   "1", "`Boilermaker Undertaker <entrants/boilermaker-undertaker.html>`__", "28.25", "83", "48", "$105"
+   "2", "`Running through the Okra Patch <entrants/running-through-the-okra-patch.html>`__", "27", "84.5", "45", ""
+   "3", "`The Bowl-tzmann Distribution <entrants/the-bowl-tzmann-distribution.html>`__", "26", "86.5", "47", ""
+   "4", "`Arch Enemas <entrants/arch-enemas.html>`__", "25.25", "80.25", "49", ""
+   "5", "`Mudd Butt <entrants/mudd-butt.html>`__", "24.75", "80", "48", ""
+   "6", "`Unprotected Sacks <entrants/unprotected-sacks.html>`__", "23.75", "82.75", "65", ""
+   "7", "`Kiffin's Kweef of Konfidence <entrants/kiffin-s-kweef-of-konfidence.html>`__", "23.5", "79.5", "55", ""
+   "7", "`My name is Inigo <entrants/my-name-is-inigo.html>`__", "23.5", "59", "42", ""
+   "9", "`Joey Freshwater Fertility Clinic <entrants/joey-freshwater-fertility-clinic.html>`__", "23.25", "74.25", "60", ""
+   "10", "`Bowl Movement <entrants/bowl-movement.html>`__", "23", "83.25", "48", ""
+   "11", "`Darth Spiers <entrants/darth-spiers.html>`__", "20.5", "75.75", "42", ""
+   "11", "`Lincoln Riley's Belly Tat <entrants/lincoln-riley-s-belly-tat.html>`__", "20.5", "75.75", "50", ""
+   "13", "`Inconceivable! <entrants/inconceivable.html>`__", "20", "74.5", "40", ""
+   "14", "`Double T <entrants/double-t.html>`__", "18.75", "77.5", "55", ""
+   "15", "`501c-3 and the Write Offs <entrants/501c-3-and-the-write-offs.html>`__", "18.25", "75.25", "38", ""
+   "16", "`Ags Eating Season <entrants/ags-eating-season.html>`__", "18", "75.25", "37", ""
+   "17", "`The Italian Stallion <entrants/the-italian-stallion.html>`__", "17.5", "80.5", "69", ""
+   "18", "`Micturate & Celebrate <entrants/micturate-celebrate.html>`__", "16.75", "72.25", "56", ""
+   "19", "`The Ultimate Warrior <entrants/the-ultimate-warrior.html>`__", "16.5", "78.5", "45", ""
+   "20", "`Punt Intended <entrants/punt-intended.html>`__", "16.25", "69.5", "42", ""
+   "21", "`Fourth & Long Shots <entrants/fourth-long-shots.html>`__", "12.25", "78.25", "42", ""
 
 *Max* is the most points an entry can still finish with.
 
