@@ -1,6 +1,6 @@
 **Fourth & Long Shots**
 
-| Rank 21 of 21 · 12.25 pts · max 78.25
+| Rank 21 of 21 · 13.5 pts · max 78.25
 | `All rankings <../rankings.html>`__
 
 .. csv-table::
@@ -32,7 +32,7 @@
    "23", "Duke's Mayo Bowl (North Carolina −6 vs. Illinois)", "Illinois", "✓ 1.5"
    "24", "68 Ventures Bowl (Marshall −2.5 vs. Central Michigan)", "Central Michigan", "✗"
    "25", "Cactus Bowl (UCF −3.5 vs. Minnesota)", "Minnesota", "✗"
-   "26", "Freedom Mortgage Military Bowl (Virginia Tech −3.5 vs. Army)", "Army", ""
+   "26", "Freedom Mortgage Military Bowl (Virginia Tech −3.5 vs. Army)", "Army", "✓ 1.25"
    "27", "The Onion Holiday Bowl (Arizona −4.5 vs. Duke)", "Duke", ""
    "28", "JLab Birmingham Bowl (South Carolina −11.5 vs. East Carolina)", "East Carolina", ""
    "29", "Pop-Tarts Bowl (Clemson −1.5 vs. Oklahoma State)", "Oklahoma State ★", ""

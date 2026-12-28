@@ -1,12 +1,12 @@
 **2026-27 Family Bowl Pool**
 
-| *Last updated:  2026-12-27 10:34:46*
+| *Last updated:  2026-12-28 16:24:47*
 | *24 entries*
 
 .. csv-table::
    :header: "Prize", "Counts", "Games scored", "Leader"
    :class: rankings
 
-   "`Bowls <bowls/index.html>`__", "Non-playoff bowls, sure things, bowl bonus questions", "21 of 36", "Claw (20.5)"
+   "`Bowls <bowls/index.html>`__", "Non-playoff bowls, sure things, bowl bonus questions", "22 of 36", "Claw (20.5)"
    "`CFP <cfp/index.html>`__", "Playoff games, CFP bonus questions", "4 of 11", "Baby Got Bowl Picks (10)"
-   "`Combined <combined/index.html>`__", "Everything", "25 of 47", "Claw (25.5)"
+   "`Combined <combined/index.html>`__", "Everything", "26 of 47", "Claw (25.5)"

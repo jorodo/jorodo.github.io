@@ -1,6 +1,6 @@
 **The Midnight Muncher**
 
-| Rank 6 of 24 · 23.25 pts · max 77.75
+| Rank 7 of 24 · 23.25 pts · max 76.75
 | `All rankings <../rankings.html>`__
 
 .. csv-table::
@@ -32,7 +32,7 @@
    "23", "Duke's Mayo Bowl (North Carolina −6 vs. Illinois)", "North Carolina", "✗"
    "24", "68 Ventures Bowl (Marshall −2.5 vs. Central Michigan)", "Marshall", "✓ 1"
    "25", "Cactus Bowl (UCF −3.5 vs. Minnesota)", "UCF ★", "✓ 2"
-   "26", "Freedom Mortgage Military Bowl (Virginia Tech −3.5 vs. Army)", "Virginia Tech", ""
+   "26", "Freedom Mortgage Military Bowl (Virginia Tech −3.5 vs. Army)", "Virginia Tech", "✗"
    "27", "The Onion Holiday Bowl (Arizona −4.5 vs. Duke)", "Arizona", ""
    "28", "JLab Birmingham Bowl (South Carolina −11.5 vs. East Carolina)", "South Carolina", ""
    "29", "Pop-Tarts Bowl (Clemson −1.5 vs. Oklahoma State)", "Oklahoma State", ""

@@ -1,6 +1,6 @@
 **2026-27 Bowl Pool**
 
-| *Last updated:  2026-12-27 10:34:46*
+| *Last updated:  2026-12-28 16:24:47*
 
 - `2026-27 Delinquents Bowl Pool <delinquents/index.html>`__
 
@@ -8,7 +8,7 @@
 
   - `CFP <delinquents/cfp/index.html>`__ — leader: Boilermaker Undertaker, The Bowl-tzmann Distribution (11)
 
-  - `Combined <delinquents/combined/index.html>`__ — leader: Boilermaker Undertaker (28.25)
+  - `Combined <delinquents/combined/index.html>`__ — leader: Boilermaker Undertaker (29.5)
 
 - `2026-27 Family Bowl Pool <family/index.html>`__
 
