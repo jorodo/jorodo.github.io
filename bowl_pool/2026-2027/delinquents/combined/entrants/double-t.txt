@@ -1,6 +1,6 @@
 **Double T**
 
-| Rank 14 of 21 · 21 pts · max 77.5
+| Rank 15 of 21 · 22 pts · max 77.5
 | `All rankings <../rankings.html>`__
 
 .. csv-table::
@@ -34,7 +34,7 @@
    "25", "Cactus Bowl (UCF −3.5 vs. Minnesota)", "UCF", "✓ 1"
    "26", "Freedom Mortgage Military Bowl (Virginia Tech −3.5 vs. Army)", "Army", "✓ 1.25"
    "27", "The Onion Holiday Bowl (Arizona −4.5 vs. Duke)", "Arizona", "✓ 1"
-   "28", "JLab Birmingham Bowl (South Carolina −11.5 vs. East Carolina)", "South Carolina", ""
+   "28", "JLab Birmingham Bowl (South Carolina −11.5 vs. East Carolina)", "South Carolina", "✓ 1"
    "29", "Pop-Tarts Bowl (Clemson −1.5 vs. Oklahoma State)", "Oklahoma State", ""
    "30", "Valero Alamo Bowl (Oregon −4 vs. Houston)", "Houston", ""
    "31", "TaxSlayer Gator Bowl (Auburn −7.5 vs. Louisville)", "Auburn", ""

@@ -1,6 +1,6 @@
 **Vibe Picked**
 
-| Rank 3 of 24 · 25.25 pts · max 77.25
+| Rank 3 of 24 · 27.25 pts · max 77.25
 | `All rankings <../rankings.html>`__
 
 .. csv-table::
@@ -34,7 +34,7 @@
    "25", "Cactus Bowl (UCF −3.5 vs. Minnesota)", "UCF", "✓ 1"
    "26", "Freedom Mortgage Military Bowl (Virginia Tech −3.5 vs. Army)", "Virginia Tech", "✗"
    "27", "The Onion Holiday Bowl (Arizona −4.5 vs. Duke)", "Arizona", "✓ 1"
-   "28", "JLab Birmingham Bowl (South Carolina −11.5 vs. East Carolina)", "South Carolina ★", ""
+   "28", "JLab Birmingham Bowl (South Carolina −11.5 vs. East Carolina)", "South Carolina ★", "✓ 2"
    "29", "Pop-Tarts Bowl (Clemson −1.5 vs. Oklahoma State)", "Clemson", ""
    "30", "Valero Alamo Bowl (Oregon −4 vs. Houston)", "Oregon", ""
    "31", "TaxSlayer Gator Bowl (Auburn −7.5 vs. Louisville)", "Auburn", ""
