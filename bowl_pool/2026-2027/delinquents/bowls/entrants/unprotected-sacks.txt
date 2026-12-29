@@ -1,6 +1,6 @@
 **Unprotected Sacks**
 
-| Rank 9 of 21 · 16.75 pts · max 46.75
+| Rank 8 of 21 · 17.75 pts · max 46.75
 | `All rankings <../rankings.html>`__
 
 .. csv-table::
@@ -29,7 +29,7 @@
    "24", "68 Ventures Bowl (Marshall −2.5 vs. Central Michigan)", "Marshall", "✓ 1"
    "25", "Cactus Bowl (UCF −3.5 vs. Minnesota)", "Minnesota", "✗"
    "26", "Freedom Mortgage Military Bowl (Virginia Tech −3.5 vs. Army)", "Virginia Tech", "✗"
-   "27", "The Onion Holiday Bowl (Arizona −4.5 vs. Duke)", "Arizona", ""
+   "27", "The Onion Holiday Bowl (Arizona −4.5 vs. Duke)", "Arizona", "✓ 1"
    "28", "JLab Birmingham Bowl (South Carolina −11.5 vs. East Carolina)", "South Carolina ★", ""
    "29", "Pop-Tarts Bowl (Clemson −1.5 vs. Oklahoma State)", "Oklahoma State", ""
    "30", "Valero Alamo Bowl (Oregon −4 vs. Houston)", "Houston", ""

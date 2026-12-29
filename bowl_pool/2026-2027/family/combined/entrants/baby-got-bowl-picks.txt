@@ -1,6 +1,6 @@
 **Baby Got Bowl Picks**
 
-| Rank 14 of 24 · 20.75 pts · max 84.25
+| Rank 15 of 24 · 20.75 pts · max 82.75
 | `All rankings <../rankings.html>`__
 
 .. csv-table::
@@ -33,7 +33,7 @@
    "24", "68 Ventures Bowl (Marshall −2.5 vs. Central Michigan)", "Marshall", "✓ 1"
    "25", "Cactus Bowl (UCF −3.5 vs. Minnesota)", "UCF", "✓ 1"
    "26", "Freedom Mortgage Military Bowl (Virginia Tech −3.5 vs. Army)", "Virginia Tech", "✗"
-   "27", "The Onion Holiday Bowl (Arizona −4.5 vs. Duke)", "Duke", ""
+   "27", "The Onion Holiday Bowl (Arizona −4.5 vs. Duke)", "Duke", "✗"
    "28", "JLab Birmingham Bowl (South Carolina −11.5 vs. East Carolina)", "East Carolina", ""
    "29", "Pop-Tarts Bowl (Clemson −1.5 vs. Oklahoma State)", "Oklahoma State ★", ""
    "30", "Valero Alamo Bowl (Oregon −4 vs. Houston)", "Houston", ""
