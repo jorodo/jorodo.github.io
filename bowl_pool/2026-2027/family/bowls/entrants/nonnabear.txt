@@ -1,6 +1,6 @@
 **#NonnaBear**
 
-| Rank 17 of 24 · 15.25 pts · max 37.25
+| Rank 16 of 24 · 17.25 pts · max 37.25
 | `All rankings <../rankings.html>`__
 
 .. csv-table::
@@ -33,7 +33,7 @@
    "28", "JLab Birmingham Bowl (South Carolina −11.5 vs. East Carolina)", "South Carolina", "✓ 1"
    "29", "Pop-Tarts Bowl (Clemson −1.5 vs. Oklahoma State)", "Clemson", "✗"
    "30", "Valero Alamo Bowl (Oregon −4 vs. Houston)", "Houston", "✗"
-   "31", "TaxSlayer Gator Bowl (Auburn −7.5 vs. Louisville)", "Auburn ★", ""
+   "31", "TaxSlayer Gator Bowl (Auburn −7.5 vs. Louisville)", "Auburn ★", "✓ 2"
    "32", "Liberty Mutual Music City Bowl (Kentucky −3 vs. Penn State)", "Kentucky", ""
    "34", "ReliaQuest Bowl (Florida −3 vs. Nebraska)", "Nebraska", ""
    "35", "Old El Paso Sun Bowl (UCLA −4.5 vs. SMU)", "UCLA", ""

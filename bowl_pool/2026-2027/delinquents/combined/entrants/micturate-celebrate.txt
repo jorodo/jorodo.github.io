@@ -1,6 +1,6 @@
 **Micturate & Celebrate**
 
-| Rank 20 of 21 · 19 pts · max 67.25
+| Rank 19 of 21 · 20 pts · max 67.25
 | `All rankings <../rankings.html>`__
 
 .. csv-table::
@@ -37,7 +37,7 @@
    "28", "JLab Birmingham Bowl (South Carolina −11.5 vs. East Carolina)", "East Carolina", "✗"
    "29", "Pop-Tarts Bowl (Clemson −1.5 vs. Oklahoma State)", "Clemson", "✗"
    "30", "Valero Alamo Bowl (Oregon −4 vs. Houston)", "Houston", "✗"
-   "31", "TaxSlayer Gator Bowl (Auburn −7.5 vs. Louisville)", "Auburn", ""
+   "31", "TaxSlayer Gator Bowl (Auburn −7.5 vs. Louisville)", "Auburn", "✓ 1"
    "32", "Liberty Mutual Music City Bowl (Kentucky −3 vs. Penn State)", "Penn State", ""
    "33", "CFP Quarterfinal (Fiesta) (Utah vs. Miami)", "Texas Tech", "out"
    "34", "ReliaQuest Bowl (Florida −3 vs. Nebraska)", "Nebraska", ""

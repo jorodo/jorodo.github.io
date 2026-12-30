@@ -1,6 +1,6 @@
 **The Italian Stallion**
 
-| Rank 19 of 21 · 14.75 pts · max 42.5
+| Rank 19 of 21 · 14.75 pts · max 40.5
 | `All rankings <../rankings.html>`__
 
 .. csv-table::
@@ -33,7 +33,7 @@
    "28", "JLab Birmingham Bowl (South Carolina −11.5 vs. East Carolina)", "East Carolina", "✗"
    "29", "Pop-Tarts Bowl (Clemson −1.5 vs. Oklahoma State)", "Clemson", "✗"
    "30", "Valero Alamo Bowl (Oregon −4 vs. Houston)", "Oregon", "✓ 1"
-   "31", "TaxSlayer Gator Bowl (Auburn −7.5 vs. Louisville)", "Louisville", ""
+   "31", "TaxSlayer Gator Bowl (Auburn −7.5 vs. Louisville)", "Louisville", "✗"
    "32", "Liberty Mutual Music City Bowl (Kentucky −3 vs. Penn State)", "Penn State ★", ""
    "34", "ReliaQuest Bowl (Florida −3 vs. Nebraska)", "Florida", ""
    "35", "Old El Paso Sun Bowl (UCLA −4.5 vs. SMU)", "UCLA", ""

@@ -1,6 +1,6 @@
 **New Dad #1**
 
-| Rank 16 of 24 · 22.5 pts · max 71.75
+| Rank 15 of 24 · 23.5 pts · max 71.75
 | `All rankings <../rankings.html>`__
 
 .. csv-table::
@@ -37,7 +37,7 @@
    "28", "JLab Birmingham Bowl (South Carolina −11.5 vs. East Carolina)", "South Carolina", "✓ 1"
    "29", "Pop-Tarts Bowl (Clemson −1.5 vs. Oklahoma State)", "Clemson", "✗"
    "30", "Valero Alamo Bowl (Oregon −4 vs. Houston)", "Houston", "✗"
-   "31", "TaxSlayer Gator Bowl (Auburn −7.5 vs. Louisville)", "Auburn", ""
+   "31", "TaxSlayer Gator Bowl (Auburn −7.5 vs. Louisville)", "Auburn", "✓ 1"
    "32", "Liberty Mutual Music City Bowl (Kentucky −3 vs. Penn State)", "Penn State", ""
    "33", "CFP Quarterfinal (Fiesta) (Utah vs. Miami)", "Miami", ""
    "34", "ReliaQuest Bowl (Florida −3 vs. Nebraska)", "Florida", ""

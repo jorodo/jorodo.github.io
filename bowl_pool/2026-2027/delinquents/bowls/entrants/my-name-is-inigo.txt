@@ -1,6 +1,6 @@
 **My name is Inigo**
 
-| Rank 2 of 21 · 22.5 pts · max 42.5
+| Rank 2 of 21 · 23.5 pts · max 42.5
 | `All rankings <../rankings.html>`__
 
 .. csv-table::
@@ -33,7 +33,7 @@
    "28", "JLab Birmingham Bowl (South Carolina −11.5 vs. East Carolina)", "South Carolina ★", "✓ 2"
    "29", "Pop-Tarts Bowl (Clemson −1.5 vs. Oklahoma State)", "Oklahoma State", "✓ 1"
    "30", "Valero Alamo Bowl (Oregon −4 vs. Houston)", "Houston", "✗"
-   "31", "TaxSlayer Gator Bowl (Auburn −7.5 vs. Louisville)", "Auburn", ""
+   "31", "TaxSlayer Gator Bowl (Auburn −7.5 vs. Louisville)", "Auburn", "✓ 1"
    "32", "Liberty Mutual Music City Bowl (Kentucky −3 vs. Penn State)", "Kentucky", ""
    "34", "ReliaQuest Bowl (Florida −3 vs. Nebraska)", "Florida", ""
    "35", "Old El Paso Sun Bowl (UCLA −4.5 vs. SMU)", "UCLA", ""
