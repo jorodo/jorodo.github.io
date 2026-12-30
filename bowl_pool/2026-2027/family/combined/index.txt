@@ -1,8 +1,8 @@
 **2026-27 Family Bowl Pool: Combined**
 
-| *Last updated:  2026-12-29 20:26:31*
-| *Last bowl scored:  Pop-Tarts Bowl (Clemson vs. Oklahoma State)*
-| *Games scored:  29 of 47*
+| *Last updated:  2026-12-30 00:03:29*
+| *Last bowl scored:  Valero Alamo Bowl (Oregon vs. Houston)*
+| *Games scored:  30 of 47*
 
 - `Rankings <rankings.html>`_ (`csv <rankings.csv>`__) — tap a name to see that entry's picks
 - `Results <results.html>`_ (`csv <results.csv>`__)

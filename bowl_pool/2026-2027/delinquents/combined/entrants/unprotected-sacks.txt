@@ -1,6 +1,6 @@
 **Unprotected Sacks**
 
-| Rank 5 of 21 · 27.75 pts · max 81.75
+| Rank 5 of 21 · 27.75 pts · max 80.25
 | `All rankings <../rankings.html>`__
 
 .. csv-table::
@@ -36,7 +36,7 @@
    "27", "The Onion Holiday Bowl (Arizona −4.5 vs. Duke)", "Arizona", "✓ 1"
    "28", "JLab Birmingham Bowl (South Carolina −11.5 vs. East Carolina)", "South Carolina ★", "✓ 2"
    "29", "Pop-Tarts Bowl (Clemson −1.5 vs. Oklahoma State)", "Oklahoma State", "✓ 1"
-   "30", "Valero Alamo Bowl (Oregon −4 vs. Houston)", "Houston", ""
+   "30", "Valero Alamo Bowl (Oregon −4 vs. Houston)", "Houston", "✗"
    "31", "TaxSlayer Gator Bowl (Auburn −7.5 vs. Louisville)", "Louisville", ""
    "32", "Liberty Mutual Music City Bowl (Kentucky −3 vs. Penn State)", "Kentucky", ""
    "33", "CFP Quarterfinal (Fiesta) (Utah vs. Miami)", "Utah", ""

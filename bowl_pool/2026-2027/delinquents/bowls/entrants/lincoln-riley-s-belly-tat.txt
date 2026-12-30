@@ -1,6 +1,6 @@
 **Lincoln Riley's Belly Tat**
 
-| Rank 12 of 21 · 18.5 pts · max 40.75
+| Rank 10 of 21 · 19.5 pts · max 40.75
 | `All rankings <../rankings.html>`__
 
 .. csv-table::
@@ -32,7 +32,7 @@
    "27", "The Onion Holiday Bowl (Arizona −4.5 vs. Duke)", "Arizona ★", "✓ 2"
    "28", "JLab Birmingham Bowl (South Carolina −11.5 vs. East Carolina)", "South Carolina", "✓ 1"
    "29", "Pop-Tarts Bowl (Clemson −1.5 vs. Oklahoma State)", "Clemson", "✗"
-   "30", "Valero Alamo Bowl (Oregon −4 vs. Houston)", "Oregon", ""
+   "30", "Valero Alamo Bowl (Oregon −4 vs. Houston)", "Oregon", "✓ 1"
    "31", "TaxSlayer Gator Bowl (Auburn −7.5 vs. Louisville)", "Auburn", ""
    "32", "Liberty Mutual Music City Bowl (Kentucky −3 vs. Penn State)", "Penn State", ""
    "34", "ReliaQuest Bowl (Florida −3 vs. Nebraska)", "Florida", ""

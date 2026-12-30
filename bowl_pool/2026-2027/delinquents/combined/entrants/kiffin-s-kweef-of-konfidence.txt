@@ -1,6 +1,6 @@
 **Kiffin's Kweef of Konfidence**
 
-| Rank 8 of 21 · 26.5 pts · max 77.5
+| Rank 8 of 21 · 26.5 pts · max 76
 | `All rankings <../rankings.html>`__
 
 .. csv-table::
@@ -36,7 +36,7 @@
    "27", "The Onion Holiday Bowl (Arizona −4.5 vs. Duke)", "Arizona", "✓ 1"
    "28", "JLab Birmingham Bowl (South Carolina −11.5 vs. East Carolina)", "South Carolina ★", "✓ 2"
    "29", "Pop-Tarts Bowl (Clemson −1.5 vs. Oklahoma State)", "Clemson", "✗"
-   "30", "Valero Alamo Bowl (Oregon −4 vs. Houston)", "Houston", ""
+   "30", "Valero Alamo Bowl (Oregon −4 vs. Houston)", "Houston", "✗"
    "31", "TaxSlayer Gator Bowl (Auburn −7.5 vs. Louisville)", "Auburn", ""
    "32", "Liberty Mutual Music City Bowl (Kentucky −3 vs. Penn State)", "Kentucky", ""
    "33", "CFP Quarterfinal (Fiesta) (Utah vs. Miami)", "Miami", ""
