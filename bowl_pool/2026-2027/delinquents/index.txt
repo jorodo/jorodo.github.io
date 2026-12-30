@@ -1,6 +1,6 @@
 **2026-27 Delinquents Bowl Pool**
 
-| *Last updated:  2026-12-29 17:09:57*
+| *Last updated:  2026-12-29 20:26:29*
 | *21 entries*
 | *Pot:  $210 (21 entries × $10) · Bowls 25% · CFP 25% · Combined 50%*
 
@@ -8,6 +8,6 @@
    :header: "Prize", "Counts", "Games scored", "Leader"
    :class: rankings
 
-   "`Bowls <bowls/index.html>`__", "Non-playoff bowls, sure things, bowl bonus questions", "24 of 36", "Mudd Butt (21.75)"
+   "`Bowls <bowls/index.html>`__", "Non-playoff bowls, sure things, bowl bonus questions", "25 of 36", "Mudd Butt (22.75)"
    "`CFP <cfp/index.html>`__", "Playoff games, CFP bonus questions", "4 of 11", "Boilermaker Undertaker, The Bowl-tzmann Distribution (11)"
-   "`Combined <combined/index.html>`__", "Everything", "28 of 47", "Boilermaker Undertaker (32.5)"
+   "`Combined <combined/index.html>`__", "Everything", "29 of 47", "Boilermaker Undertaker (32.5)"

@@ -1,4 +1,4 @@
-| *Last updated:  2026-12-29 17:09:58*
+| *Last updated:  2026-12-29 20:26:30*
 | *Last bowl scored:  CFP First Round (at Miami) (Miami vs. Texas Tech)*
 
 .. csv-table::

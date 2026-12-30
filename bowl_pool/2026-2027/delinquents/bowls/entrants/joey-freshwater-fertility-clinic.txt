@@ -1,6 +1,6 @@
 **Joey Freshwater Fertility Clinic**
 
-| Rank 11 of 21 · 18.25 pts · max 43.75
+| Rank 13 of 21 · 18.25 pts · max 42.75
 | `All rankings <../rankings.html>`__
 
 .. csv-table::
@@ -31,7 +31,7 @@
    "26", "Freedom Mortgage Military Bowl (Virginia Tech −3.5 vs. Army)", "Virginia Tech", "✗"
    "27", "The Onion Holiday Bowl (Arizona −4.5 vs. Duke)", "Duke", "✗"
    "28", "JLab Birmingham Bowl (South Carolina −11.5 vs. East Carolina)", "South Carolina", "✓ 1"
-   "29", "Pop-Tarts Bowl (Clemson −1.5 vs. Oklahoma State)", "Clemson", ""
+   "29", "Pop-Tarts Bowl (Clemson −1.5 vs. Oklahoma State)", "Clemson", "✗"
    "30", "Valero Alamo Bowl (Oregon −4 vs. Houston)", "Houston", ""
    "31", "TaxSlayer Gator Bowl (Auburn −7.5 vs. Louisville)", "Auburn", ""
    "32", "Liberty Mutual Music City Bowl (Kentucky −3 vs. Penn State)", "Kentucky ★", ""

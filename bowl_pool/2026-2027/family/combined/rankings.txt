@@ -1,34 +1,34 @@
-| *Last updated:  2026-12-29 17:09:59*
-| *Last bowl scored:  JLab Birmingham Bowl (South Carolina vs. East Carolina)*
+| *Last updated:  2026-12-29 20:26:31*
+| *Last bowl scored:  Pop-Tarts Bowl (Clemson vs. Oklahoma State)*
 
 .. csv-table::
    :header: "#", "Entry", "Pts", "Max", "TB"
    :class: rankings
 
-   "1", "`Claw <entrants/claw.html>`__", "28.5", "79.5", "38"
-   "2", "`Arch Support <entrants/arch-support.html>`__", "28.25", "79.25", "49"
-   "3", "`Stripe <entrants/stripe.html>`__", "27.25", "77.25", "40"
-   "3", "`Vibe Picked <entrants/vibe-picked.html>`__", "27.25", "77.25", "48"
-   "5", "`D-bo <entrants/d-bo.html>`__", "27", "74", "41"
-   "6", "`Battle of the Bots <entrants/battle-of-the-bots.html>`__", "26.25", "78.5", "45"
-   "7", "`I like them French fried potaters <entrants/i-like-them-french-fried-potaters.html>`__", "25.5", "77.5", "55"
-   "8", "`Mohawk <entrants/mohawk.html>`__", "25.25", "76.25", "38"
-   "8", "`The Midnight Muncher <entrants/the-midnight-muncher.html>`__", "25.25", "76.75", "43"
-   "10", "`ForAunt <entrants/foraunt.html>`__", "25", "76", "49"
-   "11", "`Mama longhorn <entrants/mama-longhorn.html>`__", "24.25", "76.25", "71"
-   "12", "`ooragub <entrants/ooragub.html>`__", "24", "75.75", "54"
-   "13", "`Mama Dawg <entrants/mama-dawg.html>`__", "22.5", "72", "41"
-   "13", "`New Dad #1 <entrants/new-dad-1.html>`__", "22.5", "74.25", "56"
-   "15", "`AI Have a Feeling <entrants/ai-have-a-feeling.html>`__", "21.75", "73.5", "52"
-   "16", "`Baby Got Bowl Picks <entrants/baby-got-bowl-picks.html>`__", "20.75", "80.25", "59"
-   "17", "`Dave’s closing ceremony <entrants/dave-s-closing-ceremony.html>`__", "20.5", "71", "65"
-   "18", "`#NonnaBear <entrants/nonnabear.html>`__", "20.25", "72.75", "49"
-   "19", "`GlamKam <entrants/glamkam.html>`__", "19.5", "66.25", "52"
-   "20", "`Anyone but georgia <entrants/anyone-but-georgia.html>`__", "19.25", "70.75", "51"
-   "21", "`Shot in the Dark <entrants/shot-in-the-dark.html>`__", "15.25", "60.5", "64"
-   "21", "`Thingo-ba-dingo <entrants/thingo-ba-dingo.html>`__", "15.25", "61.5", "51"
-   "23", "`kylodog <entrants/kylodog.html>`__", "13.5", "72.25", "54"
-   "24", "`Sascha Picks Dogs <entrants/sascha-picks-dogs.html>`__", "11.5", "51.25", "60"
+   "1", "`Claw <entrants/claw.html>`__", "29.5", "79.5", "38"
+   "2", "`Arch Support <entrants/arch-support.html>`__", "28.25", "78.25", "49"
+   "3", "`Stripe <entrants/stripe.html>`__", "27.25", "76.25", "40"
+   "3", "`Vibe Picked <entrants/vibe-picked.html>`__", "27.25", "76.25", "48"
+   "5", "`D-bo <entrants/d-bo.html>`__", "27", "73", "41"
+   "6", "`Battle of the Bots <entrants/battle-of-the-bots.html>`__", "26.25", "77.5", "45"
+   "6", "`Mohawk <entrants/mohawk.html>`__", "26.25", "76.25", "38"
+   "6", "`The Midnight Muncher <entrants/the-midnight-muncher.html>`__", "26.25", "76.75", "43"
+   "9", "`ForAunt <entrants/foraunt.html>`__", "26", "76", "49"
+   "10", "`I like them French fried potaters <entrants/i-like-them-french-fried-potaters.html>`__", "25.5", "76.5", "55"
+   "11", "`Mama longhorn <entrants/mama-longhorn.html>`__", "25.25", "76.25", "71"
+   "12", "`ooragub <entrants/ooragub.html>`__", "24", "74.75", "54"
+   "13", "`Baby Got Bowl Picks <entrants/baby-got-bowl-picks.html>`__", "22.75", "80.25", "59"
+   "14", "`Dave’s closing ceremony <entrants/dave-s-closing-ceremony.html>`__", "22.5", "71", "65"
+   "14", "`Mama Dawg <entrants/mama-dawg.html>`__", "22.5", "71", "41"
+   "14", "`New Dad #1 <entrants/new-dad-1.html>`__", "22.5", "73.25", "56"
+   "17", "`AI Have a Feeling <entrants/ai-have-a-feeling.html>`__", "21.75", "72.5", "52"
+   "18", "`#NonnaBear <entrants/nonnabear.html>`__", "20.25", "71.75", "49"
+   "18", "`Anyone but georgia <entrants/anyone-but-georgia.html>`__", "20.25", "70.75", "51"
+   "20", "`GlamKam <entrants/glamkam.html>`__", "19.5", "64.25", "52"
+   "21", "`Thingo-ba-dingo <entrants/thingo-ba-dingo.html>`__", "16.25", "61.5", "51"
+   "22", "`Shot in the Dark <entrants/shot-in-the-dark.html>`__", "15.25", "59.5", "64"
+   "23", "`kylodog <entrants/kylodog.html>`__", "14.5", "72.25", "54"
+   "24", "`Sascha Picks Dogs <entrants/sascha-picks-dogs.html>`__", "12.5", "51.25", "60"
 
 *Max* is the most points an entry can still finish with.
 

@@ -1,8 +1,8 @@
 **2026-27 Delinquents Bowl Pool: Bowls**
 
-| *Last updated:  2026-12-29 17:09:55*
-| *Last bowl scored:  JLab Birmingham Bowl (South Carolina vs. East Carolina)*
-| *Games scored:  24 of 36*
+| *Last updated:  2026-12-29 20:26:27*
+| *Last bowl scored:  Pop-Tarts Bowl (Clemson vs. Oklahoma State)*
+| *Games scored:  25 of 36*
 | *Prize:  $52.50 (25% of the $210 pot)*
 
 - `Rankings <rankings.html>`_ (`csv <rankings.csv>`__) — tap a name to see that entry's picks
