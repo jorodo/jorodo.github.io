@@ -1,6 +1,6 @@
 **Shot in the Dark**
 
-| Rank 22 of 24 · 3 pts · max 21
+| Rank 23 of 24 · 3 pts · max 21
 | `All rankings <../rankings.html>`__
 
 .. csv-table::
@@ -11,7 +11,7 @@
    "7", "CFP First Round (at Tennessee) (Tennessee −4 vs. Iowa)", "Tennessee", "✗"
    "8", "CFP First Round (at Texas) (Texas −20.5 vs. Boise State)", "Boise State", "✗"
    "9", "CFP First Round (at Miami) (Miami −7 vs. Texas Tech)", "Texas Tech", "✗"
-   "33", "CFP Quarterfinal (Fiesta) (Utah vs. Miami)", "Texas Tech", "out"
+   "33", "CFP Quarterfinal (Fiesta) (Utah vs. Miami)", "Texas Tech", "✗"
    "38", "CFP Quarterfinal (Cotton) (Notre Dame vs. Iowa)", "Tennessee", "out"
    "39", "CFP Quarterfinal (Peach) (Georgia vs. BYU)", "BYU", ""
    "40", "CFP Quarterfinal (Rose) (Wake Forest vs. Texas)", "Wake Forest", ""

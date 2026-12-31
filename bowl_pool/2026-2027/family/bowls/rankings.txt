@@ -1,4 +1,4 @@
-| *Last updated:  2026-12-30 19:24:10*
+| *Last updated:  2026-12-30 22:14:44*
 | *Last bowl scored:  Liberty Mutual Music City Bowl (Kentucky vs. Penn State)*
 
 .. csv-table::

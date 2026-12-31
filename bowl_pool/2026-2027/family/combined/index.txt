@@ -1,8 +1,8 @@
 **2026-27 Family Bowl Pool: Combined**
 
-| *Last updated:  2026-12-30 19:24:12*
-| *Last bowl scored:  Liberty Mutual Music City Bowl (Kentucky vs. Penn State)*
-| *Games scored:  32 of 47*
+| *Last updated:  2026-12-30 22:14:46*
+| *Last bowl scored:  CFP Quarterfinal (Fiesta) (Utah vs. Miami)*
+| *Games scored:  33 of 47*
 
 - `Rankings <rankings.html>`_ (`csv <rankings.csv>`__) — tap a name to see that entry's picks
 - `Results <results.html>`_ (`csv <results.csv>`__)

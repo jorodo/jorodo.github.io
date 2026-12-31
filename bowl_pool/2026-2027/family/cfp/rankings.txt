@@ -1,34 +1,34 @@
-| *Last updated:  2026-12-30 19:24:11*
-| *Last bowl scored:  CFP First Round (at Miami) (Miami vs. Texas Tech)*
+| *Last updated:  2026-12-30 22:14:45*
+| *Last bowl scored:  CFP Quarterfinal (Fiesta) (Utah vs. Miami)*
 
 .. csv-table::
    :header: "#", "Entry", "Pts", "Max", "TB"
    :class: rankings
 
-   "1", "`Baby Got Bowl Picks <entrants/baby-got-bowl-picks.html>`__", "10", "38", "59"
-   "2", "`Mama longhorn <entrants/mama-longhorn.html>`__", "9", "37", "71"
-   "2", "`ooragub <entrants/ooragub.html>`__", "9", "37", "54"
-   "4", "`Arch Support <entrants/arch-support.html>`__", "8", "36", "49"
-   "4", "`The Midnight Muncher <entrants/the-midnight-muncher.html>`__", "8", "36", "43"
-   "6", "`Battle of the Bots <entrants/battle-of-the-bots.html>`__", "7", "35", "45"
-   "6", "`kylodog <entrants/kylodog.html>`__", "7", "35", "54"
-   "6", "`Stripe <entrants/stripe.html>`__", "7", "35", "40"
-   "6", "`Vibe Picked <entrants/vibe-picked.html>`__", "7", "35", "48"
-   "10", "`ForAunt <entrants/foraunt.html>`__", "6", "34", "49"
-   "11", "`#NonnaBear <entrants/nonnabear.html>`__", "5", "33", "49"
-   "11", "`Anyone but georgia <entrants/anyone-but-georgia.html>`__", "5", "30", "51"
-   "11", "`Claw <entrants/claw.html>`__", "5", "33", "38"
-   "11", "`D-bo <entrants/d-bo.html>`__", "5", "30", "41"
-   "11", "`GlamKam <entrants/glamkam.html>`__", "5", "26", "52"
-   "11", "`I like them French fried potaters <entrants/i-like-them-french-fried-potaters.html>`__", "5", "33", "55"
-   "11", "`Mama Dawg <entrants/mama-dawg.html>`__", "5", "30", "41"
-   "11", "`Mohawk <entrants/mohawk.html>`__", "5", "33", "38"
-   "11", "`New Dad #1 <entrants/new-dad-1.html>`__", "5", "33", "56"
-   "11", "`Sascha Picks Dogs <entrants/sascha-picks-dogs.html>`__", "5", "14", "60"
-   "21", "`Dave’s closing ceremony <entrants/dave-s-closing-ceremony.html>`__", "4", "25", "65"
-   "22", "`AI Have a Feeling <entrants/ai-have-a-feeling.html>`__", "3", "31", "52"
-   "22", "`Shot in the Dark <entrants/shot-in-the-dark.html>`__", "3", "21", "64"
-   "22", "`Thingo-ba-dingo <entrants/thingo-ba-dingo.html>`__", "3", "21", "51"
+   "1", "`Baby Got Bowl Picks <entrants/baby-got-bowl-picks.html>`__", "13", "38", "59"
+   "2", "`Mama longhorn <entrants/mama-longhorn.html>`__", "12", "37", "71"
+   "3", "`Arch Support <entrants/arch-support.html>`__", "11", "36", "49"
+   "4", "`Battle of the Bots <entrants/battle-of-the-bots.html>`__", "10", "35", "45"
+   "4", "`kylodog <entrants/kylodog.html>`__", "10", "35", "54"
+   "4", "`Vibe Picked <entrants/vibe-picked.html>`__", "10", "35", "48"
+   "7", "`ForAunt <entrants/foraunt.html>`__", "9", "34", "49"
+   "7", "`ooragub <entrants/ooragub.html>`__", "9", "34", "54"
+   "9", "`#NonnaBear <entrants/nonnabear.html>`__", "8", "33", "49"
+   "9", "`GlamKam <entrants/glamkam.html>`__", "8", "26", "52"
+   "9", "`The Midnight Muncher <entrants/the-midnight-muncher.html>`__", "8", "29", "43"
+   "12", "`Stripe <entrants/stripe.html>`__", "7", "23", "40"
+   "13", "`AI Have a Feeling <entrants/ai-have-a-feeling.html>`__", "6", "31", "52"
+   "14", "`Anyone but georgia <entrants/anyone-but-georgia.html>`__", "5", "23", "51"
+   "14", "`Claw <entrants/claw.html>`__", "5", "30", "38"
+   "14", "`D-bo <entrants/d-bo.html>`__", "5", "23", "41"
+   "14", "`I like them French fried potaters <entrants/i-like-them-french-fried-potaters.html>`__", "5", "30", "55"
+   "14", "`Mama Dawg <entrants/mama-dawg.html>`__", "5", "23", "41"
+   "14", "`Mohawk <entrants/mohawk.html>`__", "5", "30", "38"
+   "14", "`New Dad #1 <entrants/new-dad-1.html>`__", "5", "30", "56"
+   "14", "`Sascha Picks Dogs <entrants/sascha-picks-dogs.html>`__", "5", "14", "60"
+   "22", "`Dave’s closing ceremony <entrants/dave-s-closing-ceremony.html>`__", "4", "25", "65"
+   "23", "`Shot in the Dark <entrants/shot-in-the-dark.html>`__", "3", "21", "64"
+   "23", "`Thingo-ba-dingo <entrants/thingo-ba-dingo.html>`__", "3", "21", "51"
 
 *Max* is the most points an entry can still finish with.
 
