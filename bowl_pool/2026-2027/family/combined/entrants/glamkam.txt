@@ -1,6 +1,6 @@
 **GlamKam**
 
-| Rank 19 of 24 · 21.5 pts · max 62.75
+| Rank 18 of 24 · 22.75 pts · max 62.75
 | `All rankings <../rankings.html>`__
 
 .. csv-table::
@@ -38,7 +38,7 @@
    "29", "Pop-Tarts Bowl (Clemson −1.5 vs. Oklahoma State)", "Clemson ★", "✗"
    "30", "Valero Alamo Bowl (Oregon −4 vs. Houston)", "Houston", "✗"
    "31", "TaxSlayer Gator Bowl (Auburn −7.5 vs. Louisville)", "Auburn ★", "✓ 2"
-   "32", "Liberty Mutual Music City Bowl (Kentucky −3 vs. Penn State)", "Penn State", ""
+   "32", "Liberty Mutual Music City Bowl (Kentucky −3 vs. Penn State)", "Penn State", "✓ 1.25"
    "33", "CFP Quarterfinal (Fiesta) (Utah vs. Miami)", "Utah", ""
    "34", "ReliaQuest Bowl (Florida −3 vs. Nebraska)", "Florida", ""
    "35", "Old El Paso Sun Bowl (UCLA −4.5 vs. SMU)", "UCLA", ""

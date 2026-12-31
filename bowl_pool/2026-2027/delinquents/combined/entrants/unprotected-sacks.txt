@@ -1,6 +1,6 @@
 **Unprotected Sacks**
 
-| Rank 6 of 21 · 27.75 pts · max 78.25
+| Rank 6 of 21 · 27.75 pts · max 77.25
 | `All rankings <../rankings.html>`__
 
 .. csv-table::
@@ -38,7 +38,7 @@
    "29", "Pop-Tarts Bowl (Clemson −1.5 vs. Oklahoma State)", "Oklahoma State", "✓ 1"
    "30", "Valero Alamo Bowl (Oregon −4 vs. Houston)", "Houston", "✗"
    "31", "TaxSlayer Gator Bowl (Auburn −7.5 vs. Louisville)", "Louisville", "✗"
-   "32", "Liberty Mutual Music City Bowl (Kentucky −3 vs. Penn State)", "Kentucky", ""
+   "32", "Liberty Mutual Music City Bowl (Kentucky −3 vs. Penn State)", "Kentucky", "✗"
    "33", "CFP Quarterfinal (Fiesta) (Utah vs. Miami)", "Utah", ""
    "34", "ReliaQuest Bowl (Florida −3 vs. Nebraska)", "Florida", ""
    "35", "Old El Paso Sun Bowl (UCLA −4.5 vs. SMU)", "UCLA ★", ""

@@ -1,6 +1,6 @@
 **Punt Intended**
 
-| Rank 18 of 21 · 20.25 pts · max 66.5
+| Rank 18 of 21 · 21.5 pts · max 66.5
 | `All rankings <../rankings.html>`__
 
 .. csv-table::
@@ -38,7 +38,7 @@
    "29", "Pop-Tarts Bowl (Clemson −1.5 vs. Oklahoma State)", "Clemson ★", "✗"
    "30", "Valero Alamo Bowl (Oregon −4 vs. Houston)", "Oregon", "✓ 1"
    "31", "TaxSlayer Gator Bowl (Auburn −7.5 vs. Louisville)", "Auburn", "✓ 1"
-   "32", "Liberty Mutual Music City Bowl (Kentucky −3 vs. Penn State)", "Penn State", ""
+   "32", "Liberty Mutual Music City Bowl (Kentucky −3 vs. Penn State)", "Penn State", "✓ 1.25"
    "33", "CFP Quarterfinal (Fiesta) (Utah vs. Miami)", "Miami", ""
    "34", "ReliaQuest Bowl (Florida −3 vs. Nebraska)", "Florida", ""
    "35", "Old El Paso Sun Bowl (UCLA −4.5 vs. SMU)", "UCLA ★", ""
