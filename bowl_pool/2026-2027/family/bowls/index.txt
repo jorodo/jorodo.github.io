@@ -1,8 +1,8 @@
 **2026-27 Family Bowl Pool: Bowls**
 
-| *Last updated:  2026-12-30 22:14:44*
-| *Last bowl scored:  Liberty Mutual Music City Bowl (Kentucky vs. Penn State)*
-| *Games scored:  28 of 36*
+| *Last updated:  2026-12-31 14:53:00*
+| *Last bowl scored:  ReliaQuest Bowl (Florida vs. Nebraska)*
+| *Games scored:  29 of 36*
 
 - `Rankings <rankings.html>`_ (`csv <rankings.csv>`__) — tap a name to see that entry's picks
 - `Results <results.html>`_ (`csv <results.csv>`__)

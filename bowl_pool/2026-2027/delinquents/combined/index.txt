@@ -1,8 +1,8 @@
 **2026-27 Delinquents Bowl Pool: Combined**
 
-| *Last updated:  2026-12-30 22:14:44*
-| *Last bowl scored:  CFP Quarterfinal (Fiesta) (Utah vs. Miami)*
-| *Games scored:  33 of 47*
+| *Last updated:  2026-12-31 14:52:58*
+| *Last bowl scored:  ReliaQuest Bowl (Florida vs. Nebraska)*
+| *Games scored:  34 of 47*
 | *Prize:  $105 (50% of the $210 pot)*
 
 - `Rankings <rankings.html>`_ (`csv <rankings.csv>`__) — tap a name to see that entry's picks

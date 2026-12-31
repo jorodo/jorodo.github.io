@@ -1,6 +1,6 @@
 **Thingo-ba-dingo**
 
-| Rank 22 of 24 · 18.5 pts · max 59.5
+| Rank 22 of 24 · 21 pts · max 59.5
 | `All rankings <../rankings.html>`__
 
 .. csv-table::
@@ -40,7 +40,7 @@
    "31", "TaxSlayer Gator Bowl (Auburn −7.5 vs. Louisville)", "Louisville", "✗"
    "32", "Liberty Mutual Music City Bowl (Kentucky −3 vs. Penn State)", "Penn State", "✓ 1.25"
    "33", "CFP Quarterfinal (Fiesta) (Utah vs. Miami)", "Texas Tech", "✗"
-   "34", "ReliaQuest Bowl (Florida −3 vs. Nebraska)", "Nebraska", ""
+   "34", "ReliaQuest Bowl (Florida −3 vs. Nebraska)", "Nebraska", "✓ 2.5"
    "35", "Old El Paso Sun Bowl (UCLA −4.5 vs. SMU)", "SMU", ""
    "36", "Las Vegas Bowl (Ole Miss −1.5 vs. USC)", "USC", ""
    "37", "Kinder's Texas Bowl (Missouri −3.5 vs. Baylor)", "Baylor", ""

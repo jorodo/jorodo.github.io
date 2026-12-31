@@ -1,6 +1,6 @@
 **Dave’s closing ceremony**
 
-| Rank 13 of 24 · 19.5 pts · max 43.5
+| Rank 9 of 24 · 22 pts · max 43.5
 | `All rankings <../rankings.html>`__
 
 .. csv-table::
@@ -35,7 +35,7 @@
    "30", "Valero Alamo Bowl (Oregon −4 vs. Houston)", "Houston", "✗"
    "31", "TaxSlayer Gator Bowl (Auburn −7.5 vs. Louisville)", "Auburn", "✓ 1"
    "32", "Liberty Mutual Music City Bowl (Kentucky −3 vs. Penn State)", "Kentucky", "✗"
-   "34", "ReliaQuest Bowl (Florida −3 vs. Nebraska)", "Nebraska", ""
+   "34", "ReliaQuest Bowl (Florida −3 vs. Nebraska)", "Nebraska", "✓ 2.5"
    "35", "Old El Paso Sun Bowl (UCLA −4.5 vs. SMU)", "UCLA", ""
    "36", "Las Vegas Bowl (Ole Miss −1.5 vs. USC)", "Ole Miss", ""
    "37", "Kinder's Texas Bowl (Missouri −3.5 vs. Baylor)", "Baylor ★", ""

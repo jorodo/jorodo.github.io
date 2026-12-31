@@ -1,6 +1,6 @@
 **My name is Inigo**
 
-| Rank 5 of 21 · 31.5 pts · max 55.5
+| Rank 6 of 21 · 31.5 pts · max 53.5
 | `All rankings <../rankings.html>`__
 
 .. csv-table::
@@ -40,7 +40,7 @@
    "31", "TaxSlayer Gator Bowl (Auburn −7.5 vs. Louisville)", "Auburn", "✓ 1"
    "32", "Liberty Mutual Music City Bowl (Kentucky −3 vs. Penn State)", "Kentucky", "✗"
    "33", "CFP Quarterfinal (Fiesta) (Utah vs. Miami)", "Utah", "✓ 3"
-   "34", "ReliaQuest Bowl (Florida −3 vs. Nebraska)", "Florida", ""
+   "34", "ReliaQuest Bowl (Florida −3 vs. Nebraska)", "Florida", "✗"
    "35", "Old El Paso Sun Bowl (UCLA −4.5 vs. SMU)", "UCLA", ""
    "36", "Las Vegas Bowl (Ole Miss −1.5 vs. USC)", "Ole Miss", ""
    "37", "Kinder's Texas Bowl (Missouri −3.5 vs. Baylor)", "Missouri", ""

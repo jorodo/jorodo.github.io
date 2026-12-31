@@ -1,6 +1,6 @@
 **Lincoln Riley's Belly Tat**
 
-| Rank 7 of 21 · 21.75 pts · max 40.75
+| Rank 7 of 21 · 21.75 pts · max 38.75
 | `All rankings <../rankings.html>`__
 
 .. csv-table::
@@ -35,7 +35,7 @@
    "30", "Valero Alamo Bowl (Oregon −4 vs. Houston)", "Oregon", "✓ 1"
    "31", "TaxSlayer Gator Bowl (Auburn −7.5 vs. Louisville)", "Auburn", "✓ 1"
    "32", "Liberty Mutual Music City Bowl (Kentucky −3 vs. Penn State)", "Penn State", "✓ 1.25"
-   "34", "ReliaQuest Bowl (Florida −3 vs. Nebraska)", "Florida", ""
+   "34", "ReliaQuest Bowl (Florida −3 vs. Nebraska)", "Florida", "✗"
    "35", "Old El Paso Sun Bowl (UCLA −4.5 vs. SMU)", "UCLA", ""
    "36", "Las Vegas Bowl (Ole Miss −1.5 vs. USC)", "USC", ""
    "37", "Kinder's Texas Bowl (Missouri −3.5 vs. Baylor)", "Missouri", ""
