@@ -1,6 +1,6 @@
 **Arch Support**
 
-| Rank 10 of 24 · 24.25 pts · max 37.25
+| Rank 5 of 24 · 26.25 pts · max 37.25
 | `All rankings <../rankings.html>`__
 
 .. csv-table::
@@ -38,7 +38,7 @@
    "34", "ReliaQuest Bowl (Florida −3 vs. Nebraska)", "Florida", "✗"
    "35", "Old El Paso Sun Bowl (UCLA −4.5 vs. SMU)", "UCLA", "✓ 2"
    "36", "Las Vegas Bowl (Ole Miss −1.5 vs. USC)", "USC", "✗"
-   "37", "Kinder's Texas Bowl (Missouri −3.5 vs. Baylor)", "Missouri", ""
+   "37", "Kinder's Texas Bowl (Missouri −3.5 vs. Baylor)", "Missouri", "✓ 2"
    "41", "Ethos Citrus Bowl (Oklahoma −4 vs. Wisconsin)", "Oklahoma", ""
    "42", "SERVPRO First Responder Bowl (Louisiana Tech −1.5 vs. Memphis)", "Memphis", ""
    "43", "Snoop Dogg Arizona Bowl (North Dakota State −10.5 vs. Ohio)", "North Dakota State ★", ""

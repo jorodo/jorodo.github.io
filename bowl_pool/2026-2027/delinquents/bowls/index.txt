@@ -1,8 +1,8 @@
 **2026-27 Delinquents Bowl Pool: Bowls**
 
-| *Last updated:  2026-12-31 21:11:09*
-| *Last bowl scored:  Las Vegas Bowl (Ole Miss vs. USC)*
-| *Games scored:  31 of 36*
+| *Last updated:  2026-12-31 22:17:06*
+| *Last bowl scored:  Kinder's Texas Bowl (Missouri vs. Baylor)*
+| *Games scored:  32 of 36*
 | *Prize:  $52.50 (25% of the $210 pot)*
 
 - `Rankings <rankings.html>`_ (`csv <rankings.csv>`__) — tap a name to see that entry's picks

@@ -1,6 +1,6 @@
 **Boilermaker Undertaker**
 
-| Rank 2 of 21 · 36.5 pts · max 74
+| Rank 4 of 21 · 36.5 pts · max 71.5
 | `All rankings <../rankings.html>`__
 
 .. csv-table::
@@ -43,7 +43,7 @@
    "34", "ReliaQuest Bowl (Florida −3 vs. Nebraska)", "Florida", "✗"
    "35", "Old El Paso Sun Bowl (UCLA −4.5 vs. SMU)", "UCLA", "✓ 2"
    "36", "Las Vegas Bowl (Ole Miss −1.5 vs. USC)", "USC", "✗"
-   "37", "Kinder's Texas Bowl (Missouri −3.5 vs. Baylor)", "Baylor", ""
+   "37", "Kinder's Texas Bowl (Missouri −3.5 vs. Baylor)", "Baylor", "✗"
    "38", "CFP Quarterfinal (Cotton) (Notre Dame vs. Iowa)", "Notre Dame", ""
    "39", "CFP Quarterfinal (Peach) (Georgia vs. BYU)", "Georgia", ""
    "40", "CFP Quarterfinal (Rose) (Wake Forest vs. Texas)", "Wake Forest", ""

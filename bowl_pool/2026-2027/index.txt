@@ -1,12 +1,12 @@
 **2026-27 Bowl Pool**
 
-| *Last updated:  2026-12-31 21:11:15*
+| *Last updated:  2026-12-31 22:17:13*
 
 - `2026-27 Family Bowl Pool <family/index.html>`__
 
-  - `Bowls <family/bowls/index.html>`__ — leader: I like them French fried potaters (28)
+  - `Bowls <family/bowls/index.html>`__ — leader: I like them French fried potaters (30)
 
   - `CFP <family/cfp/index.html>`__ — leader: Baby Got Bowl Picks (13)
 
-  - `Combined <family/combined/index.html>`__ — leader: Arch Support (35.25)
+  - `Combined <family/combined/index.html>`__ — leader: Arch Support (37.25)
 

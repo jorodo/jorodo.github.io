@@ -1,6 +1,6 @@
 **Double T**
 
-| Rank 16 of 21 · 27 pts · max 61
+| Rank 16 of 21 · 29 pts · max 61
 | `All rankings <../rankings.html>`__
 
 .. csv-table::
@@ -43,7 +43,7 @@
    "34", "ReliaQuest Bowl (Florida −3 vs. Nebraska)", "Florida ★", "✗"
    "35", "Old El Paso Sun Bowl (UCLA −4.5 vs. SMU)", "SMU ★", "✗"
    "36", "Las Vegas Bowl (Ole Miss −1.5 vs. USC)", "Ole Miss ★", "✓ 3"
-   "37", "Kinder's Texas Bowl (Missouri −3.5 vs. Baylor)", "Missouri", ""
+   "37", "Kinder's Texas Bowl (Missouri −3.5 vs. Baylor)", "Missouri", "✓ 2"
    "38", "CFP Quarterfinal (Cotton) (Notre Dame vs. Iowa)", "Notre Dame", ""
    "39", "CFP Quarterfinal (Peach) (Georgia vs. BYU)", "Georgia", ""
    "40", "CFP Quarterfinal (Rose) (Wake Forest vs. Texas)", "Texas", ""
