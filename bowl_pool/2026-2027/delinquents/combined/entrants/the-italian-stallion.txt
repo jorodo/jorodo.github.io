@@ -1,6 +1,6 @@
 **The Italian Stallion**
 
-| Rank 19 of 21 · 22 pts · max 68.5
+| Rank 19 of 21 · 24 pts · max 66.5
 | `All rankings <../rankings.html>`__
 
 .. csv-table::
@@ -41,8 +41,8 @@
    "32", "Liberty Mutual Music City Bowl (Kentucky −3 vs. Penn State)", "Penn State ★", "✓ 2.25"
    "33", "CFP Quarterfinal (Fiesta) (Utah vs. Miami)", "Miami", "✗"
    "34", "ReliaQuest Bowl (Florida −3 vs. Nebraska)", "Florida", "✗"
-   "35", "Old El Paso Sun Bowl (UCLA −4.5 vs. SMU)", "UCLA", ""
-   "36", "Las Vegas Bowl (Ole Miss −1.5 vs. USC)", "USC", ""
+   "35", "Old El Paso Sun Bowl (UCLA −4.5 vs. SMU)", "UCLA", "✓ 2"
+   "36", "Las Vegas Bowl (Ole Miss −1.5 vs. USC)", "USC", "✗"
    "37", "Kinder's Texas Bowl (Missouri −3.5 vs. Baylor)", "Baylor", ""
    "38", "CFP Quarterfinal (Cotton) (Notre Dame vs. Iowa)", "Notre Dame", ""
    "39", "CFP Quarterfinal (Peach) (Georgia vs. BYU)", "Georgia", ""

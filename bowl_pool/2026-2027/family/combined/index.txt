@@ -1,8 +1,8 @@
 **2026-27 Family Bowl Pool: Combined**
 
-| *Last updated:  2026-12-31 14:53:02*
-| *Last bowl scored:  ReliaQuest Bowl (Florida vs. Nebraska)*
-| *Games scored:  34 of 47*
+| *Last updated:  2026-12-31 21:11:15*
+| *Last bowl scored:  Las Vegas Bowl (Ole Miss vs. USC)*
+| *Games scored:  36 of 47*
 
 - `Rankings <rankings.html>`_ (`csv <rankings.csv>`__) — tap a name to see that entry's picks
 - `Results <results.html>`_ (`csv <results.csv>`__)

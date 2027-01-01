@@ -1,6 +1,6 @@
 **Unprotected Sacks**
 
-| Rank 9 of 21 · 20.75 pts · max 40.25
+| Rank 9 of 21 · 23.75 pts · max 38.25
 | `All rankings <../rankings.html>`__
 
 .. csv-table::
@@ -36,8 +36,8 @@
    "31", "TaxSlayer Gator Bowl (Auburn −7.5 vs. Louisville)", "Louisville", "✗"
    "32", "Liberty Mutual Music City Bowl (Kentucky −3 vs. Penn State)", "Kentucky", "✗"
    "34", "ReliaQuest Bowl (Florida −3 vs. Nebraska)", "Florida", "✗"
-   "35", "Old El Paso Sun Bowl (UCLA −4.5 vs. SMU)", "UCLA ★", ""
-   "36", "Las Vegas Bowl (Ole Miss −1.5 vs. USC)", "USC", ""
+   "35", "Old El Paso Sun Bowl (UCLA −4.5 vs. SMU)", "UCLA ★", "✓ 3"
+   "36", "Las Vegas Bowl (Ole Miss −1.5 vs. USC)", "USC", "✗"
    "37", "Kinder's Texas Bowl (Missouri −3.5 vs. Baylor)", "Baylor", ""
    "41", "Ethos Citrus Bowl (Oklahoma −4 vs. Wisconsin)", "Wisconsin", ""
    "42", "SERVPRO First Responder Bowl (Louisiana Tech −1.5 vs. Memphis)", "Louisiana Tech", ""
