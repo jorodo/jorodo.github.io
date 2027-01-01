@@ -1,4 +1,4 @@
-| *Last updated:  2026-12-31 23:42:37*
+| *Last updated:  2027-01-01 15:07:54*
 | *Last bowl scored:  Kinder's Texas Bowl (Missouri vs. Baylor)*
 
 .. csv-table::

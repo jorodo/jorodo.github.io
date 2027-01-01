@@ -1,6 +1,6 @@
 **Baby Got Bowl Picks**
 
-| Rank 11 of 24 · 32.25 pts · max 71.25
+| Rank 9 of 24 · 35.25 pts · max 71.25
 | `All rankings <../rankings.html>`__
 
 .. csv-table::
@@ -44,7 +44,7 @@
    "35", "Old El Paso Sun Bowl (UCLA −4.5 vs. SMU)", "UCLA", "✓ 2"
    "36", "Las Vegas Bowl (Ole Miss −1.5 vs. USC)", "USC ★", "✗"
    "37", "Kinder's Texas Bowl (Missouri −3.5 vs. Baylor)", "Baylor ★", "✗"
-   "38", "CFP Quarterfinal (Cotton) (Notre Dame vs. Iowa)", "Notre Dame", ""
+   "38", "CFP Quarterfinal (Cotton) (Notre Dame vs. Iowa)", "Notre Dame", "✓ 3"
    "39", "CFP Quarterfinal (Peach) (Georgia vs. BYU)", "Georgia", ""
    "40", "CFP Quarterfinal (Rose) (Wake Forest vs. Texas)", "Wake Forest", ""
    "41", "Ethos Citrus Bowl (Oklahoma −4 vs. Wisconsin)", "Wisconsin", ""
@@ -52,7 +52,7 @@
    "43", "Snoop Dogg Arizona Bowl (North Dakota State −10.5 vs. Ohio)", "Ohio", ""
    "44", "AutoZone Liberty Bowl (LSU −6.5 vs. Iowa State)", "Iowa State", ""
    "45", "CFP Semifinal (Peach/Rose winners) (Peach winner vs. Rose winner)", "Georgia", ""
-   "46", "CFP Semifinal (Fiesta/Cotton winners) (Fiesta winner vs. Cotton winner)", "Notre Dame", ""
+   "46", "CFP Semifinal (Sugar) (Utah vs. Notre Dame)", "Notre Dame", ""
    "47", "CFP National Championship (Peach/Rose winner vs. Fiesta/Cotton winner)", "Georgia", ""
    "B1", "How many of the 36 non-playoff bowls will the underdog win?", "19-21", ""
    "B2", "How many of the 4 CFP first-round games will the road team win?", "1", "✓ 1"

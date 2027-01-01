@@ -1,6 +1,6 @@
 **2026-27 Family Bowl Pool**
 
-| *Last updated:  2026-12-31 23:42:40*
+| *Last updated:  2027-01-01 15:07:57*
 | *24 entries*
 
 .. csv-table::
@@ -8,5 +8,5 @@
    :class: rankings
 
    "`Bowls <bowls/index.html>`__", "Non-playoff bowls, sure things, bowl bonus questions", "32 of 36", "I like them French fried potaters (30)"
-   "`CFP <cfp/index.html>`__", "Playoff games, CFP bonus questions", "5 of 11", "Baby Got Bowl Picks (13)"
-   "`Combined <combined/index.html>`__", "Everything", "37 of 47", "Battle of the Bots (37.5)"
+   "`CFP <cfp/index.html>`__", "Playoff games, CFP bonus questions", "6 of 11", "Baby Got Bowl Picks (16)"
+   "`Combined <combined/index.html>`__", "Everything", "38 of 47", "Battle of the Bots (40.5)"

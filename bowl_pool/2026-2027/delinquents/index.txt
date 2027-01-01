@@ -1,6 +1,6 @@
 **2026-27 Delinquents Bowl Pool**
 
-| *Last updated:  2026-12-31 23:42:37*
+| *Last updated:  2027-01-01 15:07:54*
 | *21 entries*
 | *Pot:  $210 (21 entries × $10) · Bowls 25% · CFP 25% · Combined 50%*
 
@@ -9,5 +9,5 @@
    :class: rankings
 
    "`Bowls <bowls/index.html>`__", "Non-playoff bowls, sure things, bowl bonus questions", "32 of 36", "Mudd Butt (31)"
-   "`CFP <cfp/index.html>`__", "Playoff games, CFP bonus questions", "5 of 11", "The Bowl-tzmann Distribution (14)"
-   "`Combined <combined/index.html>`__", "Everything", "37 of 47", "Running through the Okra Patch (40.5)"
+   "`CFP <cfp/index.html>`__", "Playoff games, CFP bonus questions", "6 of 11", "The Bowl-tzmann Distribution (17)"
+   "`Combined <combined/index.html>`__", "Everything", "38 of 47", "Running through the Okra Patch (43.5)"
