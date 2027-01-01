@@ -1,4 +1,4 @@
-| *Last updated:  2026-12-31 22:17:12*
+| *Last updated:  2026-12-31 23:42:38*
 | *Last bowl scored:  CFP Quarterfinal (Fiesta) (Utah vs. Miami)*
 
 .. csv-table::

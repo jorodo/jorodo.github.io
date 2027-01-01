@@ -1,6 +1,6 @@
 **Double T**
 
-| Rank 16 of 21 · 22 pts · max 33
+| Rank 15 of 21 · 23 pts · max 33
 | `All rankings <../rankings.html>`__
 
 .. csv-table::
@@ -44,6 +44,6 @@
    "43", "Snoop Dogg Arizona Bowl (North Dakota State −10.5 vs. Ohio)", "North Dakota State", ""
    "44", "AutoZone Liberty Bowl (LSU −6.5 vs. Iowa State)", "Iowa State", ""
    "B1", "How many of the 36 non-playoff bowls will the underdog win?", "12 or fewer", ""
-   "B4", "Will USC hold Ole Miss to under 434.5 total offensive yards? (Las Vegas Bowl)", "No", ""
+   "B4", "Will USC hold Ole Miss to under 434.5 total offensive yards? (Las Vegas Bowl)", "No", "✓ 1"
 
 ★ sure thing (+1 if it wins) · ✓ points won · ✗ missed · *out*: team already eliminated

@@ -1,6 +1,6 @@
 **2026-27 Bowl Pool**
 
-| *Last updated:  2026-12-31 22:17:13*
+| *Last updated:  2026-12-31 23:42:40*
 
 - `2026-27 Family Bowl Pool <family/index.html>`__
 
@@ -8,5 +8,5 @@
 
   - `CFP <family/cfp/index.html>`__ — leader: Baby Got Bowl Picks (13)
 
-  - `Combined <family/combined/index.html>`__ — leader: Arch Support (37.25)
+  - `Combined <family/combined/index.html>`__ — leader: Battle of the Bots (37.5)
 
