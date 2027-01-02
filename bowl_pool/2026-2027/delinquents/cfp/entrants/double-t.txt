@@ -1,6 +1,6 @@
 **Double T**
 
-| Rank 8 of 21 · 10 pts · max 28
+| Rank 9 of 21 · 13 pts · max 27
 | `All rankings <../rankings.html>`__
 
 .. csv-table::
@@ -13,7 +13,7 @@
    "9", "CFP First Round (at Miami) (Miami −7 vs. Texas Tech)", "Miami", "✓ 2"
    "33", "CFP Quarterfinal (Fiesta) (Utah vs. Miami)", "Miami", "✗"
    "38", "CFP Quarterfinal (Cotton) (Notre Dame vs. Iowa)", "Notre Dame", "✓ 3"
-   "39", "CFP Quarterfinal (Peach) (Georgia vs. BYU)", "Georgia", ""
+   "39", "CFP Quarterfinal (Peach) (Georgia vs. BYU)", "Georgia", "✓ 3"
    "40", "CFP Quarterfinal (Rose) (Wake Forest vs. Texas)", "Texas", ""
    "45", "CFP Semifinal (Peach/Rose winners) (Peach winner vs. Rose winner)", "Georgia", ""
    "46", "CFP Semifinal (Sugar) (Utah vs. Notre Dame)", "Miami", "out"
@@ -22,6 +22,6 @@
    "B3", "Will the national championship be decided by 7 points or fewer?", "No", ""
    "B5", "How many times will Arch Manning be sacked vs. Boise State? (CFP first round)", "3", "✗"
    "B6", "How many touchdowns will Gio Lopez score in the CFP Quarterfinal? (Rose Bowl)", "1", ""
-   "B7", "How many quarters will Georgia shut out their opponent in the CFP Quarterfinal? (Peach Bowl)", "1", ""
+   "B7", "How many quarters will Georgia shut out their opponent in the CFP Quarterfinal? (Peach Bowl)", "1", "✗"
 
 ★ sure thing (+1 if it wins) · ✓ points won · ✗ missed · *out*: team already eliminated

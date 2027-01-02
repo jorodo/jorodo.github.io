@@ -1,6 +1,6 @@
 **Mohawk**
 
-| Rank 11 of 24 · 34.25 pts · max 65.25
+| Rank 9 of 24 · 38.25 pts · max 65.25
 | `All rankings <../rankings.html>`__
 
 .. csv-table::
@@ -45,7 +45,7 @@
    "36", "Las Vegas Bowl (Ole Miss −1.5 vs. USC)", "Ole Miss", "✓ 2"
    "37", "Kinder's Texas Bowl (Missouri −3.5 vs. Baylor)", "Baylor", "✗"
    "38", "CFP Quarterfinal (Cotton) (Notre Dame vs. Iowa)", "Notre Dame", "✓ 3"
-   "39", "CFP Quarterfinal (Peach) (Georgia vs. BYU)", "Georgia", ""
+   "39", "CFP Quarterfinal (Peach) (Georgia vs. BYU)", "Georgia", "✓ 3"
    "40", "CFP Quarterfinal (Rose) (Wake Forest vs. Texas)", "Texas", ""
    "41", "Ethos Citrus Bowl (Oklahoma −4 vs. Wisconsin)", "Oklahoma", ""
    "42", "SERVPRO First Responder Bowl (Louisiana Tech −1.5 vs. Memphis)", "Louisiana Tech", ""
@@ -60,6 +60,6 @@
    "B4", "Will USC hold Ole Miss to under 434.5 total offensive yards? (Las Vegas Bowl)", "Yes", "✗"
    "B5", "How many times will Arch Manning be sacked vs. Boise State? (CFP first round)", "2", "✓ 1"
    "B6", "How many touchdowns will Gio Lopez score in the CFP Quarterfinal? (Rose Bowl)", "2", ""
-   "B7", "How many quarters will Georgia shut out their opponent in the CFP Quarterfinal? (Peach Bowl)", "2", ""
+   "B7", "How many quarters will Georgia shut out their opponent in the CFP Quarterfinal? (Peach Bowl)", "2", "✓ 1"
 
 ★ sure thing (+1 if it wins) · ✓ points won · ✗ missed · *out*: team already eliminated

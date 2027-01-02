@@ -1,12 +1,12 @@
 **2026-27 Bowl Pool**
 
-| *Last updated:  2027-01-01 15:07:57*
+| *Last updated:  2027-01-01 18:56:08*
 
 - `2026-27 Family Bowl Pool <family/index.html>`__
 
   - `Bowls <family/bowls/index.html>`__ — leader: I like them French fried potaters (30)
 
-  - `CFP <family/cfp/index.html>`__ — leader: Baby Got Bowl Picks (16)
+  - `CFP <family/cfp/index.html>`__ — leader: Baby Got Bowl Picks (19)
 
-  - `Combined <family/combined/index.html>`__ — leader: Battle of the Bots (40.5)
+  - `Combined <family/combined/index.html>`__ — leader: Battle of the Bots (44.5)
 

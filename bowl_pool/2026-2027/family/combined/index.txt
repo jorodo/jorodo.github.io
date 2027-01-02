@@ -1,8 +1,8 @@
 **2026-27 Family Bowl Pool: Combined**
 
-| *Last updated:  2027-01-01 15:07:56*
-| *Last bowl scored:  CFP Quarterfinal (Cotton) (Notre Dame vs. Iowa)*
-| *Games scored:  38 of 47*
+| *Last updated:  2027-01-01 18:56:07*
+| *Last bowl scored:  CFP Quarterfinal (Peach) (Georgia vs. BYU)*
+| *Games scored:  39 of 47*
 
 - `Rankings <rankings.html>`_ (`csv <rankings.csv>`__) — tap a name to see that entry's picks
 - `Results <results.html>`_ (`csv <results.csv>`__)
